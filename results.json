@@ -1,150 +1,150 @@
 {
- "generated_at": "2026-11-30 15:03 UTC",
+ "generated_at": "2026-12-01 15:02 UTC",
  "test_seasons": "2024-2026",
  "markets": [
   {
    "market": "Pass attempts",
    "who": "quarterbacks",
-   "games_tested": 1192,
+   "games_tested": 1194,
    "typical_value": 32.6,
    "model_error": 6.06,
-   "naive_error": 6.34,
+   "naive_error": 6.36,
    "flat_error": 6.59,
    "ratio": 0.92,
-   "beats_naive_by": 0.286,
+   "beats_naive_by": 0.291,
    "typical_miss": 7.62,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 3065,
+     "cases": 3071,
      "said": 0.0784,
-     "happened": 0.0763
+     "happened": 0.0772
     },
     {
      "band": "10%-20%",
-     "cases": 4193,
+     "cases": 4199,
      "said": 0.1462,
-     "happened": 0.1378
+     "happened": 0.1384
     },
     {
      "band": "20%-30%",
-     "cases": 2888,
+     "cases": 2893,
      "said": 0.2493,
-     "happened": 0.2341
+     "happened": 0.2344
     },
     {
      "band": "30%-40%",
-     "cases": 2546,
+     "cases": 2551,
      "said": 0.349,
-     "happened": 0.3299
+     "happened": 0.3305
     },
     {
      "band": "40%-50%",
-     "cases": 2327,
+     "cases": 2331,
      "said": 0.445,
-     "happened": 0.4267
+     "happened": 0.4269
     },
     {
      "band": "50%-60%",
-     "cases": 2283,
-     "said": 0.5489,
-     "happened": 0.5226
+     "cases": 2286,
+     "said": 0.549,
+     "happened": 0.5223
     },
     {
      "band": "60%-70%",
-     "cases": 2352,
-     "said": 0.651,
+     "cases": 2355,
+     "said": 0.6509,
      "happened": 0.6263
     },
     {
      "band": "70%-80%",
-     "cases": 2440,
+     "cases": 2445,
      "said": 0.7513,
-     "happened": 0.7398
+     "happened": 0.7399
     },
     {
      "band": "80%-90%",
-     "cases": 3811,
+     "cases": 3818,
      "said": 0.8524,
-     "happened": 0.8454
+     "happened": 0.8457
     },
     {
      "band": "90%-100%",
-     "cases": 1511,
+     "cases": 1513,
      "said": 0.9142,
-     "happened": 0.9206
+     "happened": 0.9207
     }
    ]
   },
   {
    "market": "Carries",
    "who": "running backs",
-   "games_tested": 2524,
+   "games_tested": 2527,
    "typical_value": 11.4,
    "model_error": 3.86,
    "naive_error": 3.98,
    "flat_error": 5.37,
-   "ratio": 0.72,
-   "beats_naive_by": 0.12,
+   "ratio": 0.719,
+   "beats_naive_by": 0.119,
    "typical_miss": 5.14,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 5843,
+     "cases": 5851,
      "said": 0.0756,
      "happened": 0.0786
     },
     {
      "band": "10%-20%",
-     "cases": 7458,
+     "cases": 7467,
      "said": 0.1459,
-     "happened": 0.1516
+     "happened": 0.1519
     },
     {
      "band": "20%-30%",
-     "cases": 4444,
+     "cases": 4449,
      "said": 0.2491,
-     "happened": 0.257
+     "happened": 0.2571
     },
     {
      "band": "30%-40%",
-     "cases": 3771,
+     "cases": 3775,
      "said": 0.3476,
-     "happened": 0.358
+     "happened": 0.3579
     },
     {
      "band": "40%-50%",
-     "cases": 3158,
+     "cases": 3162,
      "said": 0.4465,
      "happened": 0.4614
     },
     {
      "band": "50%-60%",
-     "cases": 2628,
+     "cases": 2631,
      "said": 0.5495,
-     "happened": 0.5734
+     "happened": 0.5732
     },
     {
      "band": "60%-70%",
-     "cases": 2988,
+     "cases": 2991,
      "said": 0.6497,
-     "happened": 0.6827
+     "happened": 0.6824
     },
     {
      "band": "70%-80%",
-     "cases": 3316,
+     "cases": 3321,
      "said": 0.749,
-     "happened": 0.7817
+     "happened": 0.782
     },
     {
      "band": "80%-90%",
-     "cases": 4598,
+     "cases": 4604,
      "said": 0.8552,
-     "happened": 0.8836
+     "happened": 0.8838
     },
     {
      "band": "90%-100%",
-     "cases": 4704,
+     "cases": 4708,
      "said": 0.9354,
      "happened": 0.9492
     }
@@ -153,81 +153,81 @@
   {
    "market": "Targets",
    "who": "receivers and backs",
-   "games_tested": 7860,
+   "games_tested": 7874,
    "typical_value": 5.0,
    "model_error": 1.86,
    "naive_error": 1.96,
    "flat_error": 2.37,
-   "ratio": 0.786,
+   "ratio": 0.787,
    "beats_naive_by": 0.099,
    "typical_miss": 2.46,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4862,
-     "said": 0.0715,
-     "happened": 0.0642
+     "cases": 4743,
+     "said": 0.0746,
+     "happened": 0.0639
     },
     {
      "band": "10%-20%",
-     "cases": 5213,
-     "said": 0.1422,
-     "happened": 0.1329
+     "cases": 5367,
+     "said": 0.1435,
+     "happened": 0.1232
     },
     {
      "band": "20%-30%",
-     "cases": 3655,
-     "said": 0.2476,
-     "happened": 0.2394
+     "cases": 3670,
+     "said": 0.2482,
+     "happened": 0.2234
     },
     {
      "band": "30%-40%",
-     "cases": 2630,
-     "said": 0.3472,
-     "happened": 0.3411
+     "cases": 2692,
+     "said": 0.3478,
+     "happened": 0.3295
     },
     {
      "band": "40%-50%",
-     "cases": 2071,
-     "said": 0.4472,
-     "happened": 0.4524
+     "cases": 1988,
+     "said": 0.448,
+     "happened": 0.4482
     },
     {
      "band": "50%-60%",
-     "cases": 2252,
-     "said": 0.5499,
-     "happened": 0.5515
+     "cases": 2134,
+     "said": 0.5518,
+     "happened": 0.5553
     },
     {
      "band": "60%-70%",
-     "cases": 2187,
-     "said": 0.6525,
-     "happened": 0.6488
+     "cases": 2240,
+     "said": 0.6498,
+     "happened": 0.6545
     },
     {
      "band": "70%-80%",
-     "cases": 2748,
-     "said": 0.7512,
-     "happened": 0.7606
+     "cases": 2616,
+     "said": 0.7529,
+     "happened": 0.7557
     },
     {
      "band": "80%-90%",
-     "cases": 3752,
-     "said": 0.8522,
-     "happened": 0.8494
+     "cases": 3996,
+     "said": 0.8529,
+     "happened": 0.8544
     },
     {
      "band": "90%-100%",
-     "cases": 6630,
-     "said": 0.9471,
-     "happened": 0.9499
+     "cases": 6551,
+     "said": 0.9449,
+     "happened": 0.9484
     }
    ]
   },
   {
    "market": "Receptions",
    "who": "receivers and backs",
-   "games_tested": 7860,
+   "games_tested": 7874,
    "typical_value": 3.4,
    "model_error": 1.49,
    "naive_error": 1.54,
@@ -238,63 +238,63 @@
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4229,
-     "said": 0.0705,
-     "happened": 0.0653
+     "cases": 3819,
+     "said": 0.0731,
+     "happened": 0.0631
     },
     {
      "band": "10%-20%",
-     "cases": 4059,
-     "said": 0.1429,
-     "happened": 0.1426
+     "cases": 4236,
+     "said": 0.1417,
+     "happened": 0.128
     },
     {
      "band": "20%-30%",
-     "cases": 2791,
-     "said": 0.2457,
-     "happened": 0.2293
+     "cases": 2785,
+     "said": 0.2464,
+     "happened": 0.2118
     },
     {
      "band": "30%-40%",
-     "cases": 2123,
-     "said": 0.3497,
-     "happened": 0.3566
+     "cases": 2194,
+     "said": 0.3476,
+     "happened": 0.3355
     },
     {
      "band": "40%-50%",
-     "cases": 1787,
-     "said": 0.4483,
-     "happened": 0.4449
+     "cases": 1865,
+     "said": 0.4469,
+     "happened": 0.444
     },
     {
      "band": "50%-60%",
-     "cases": 1682,
-     "said": 0.5504,
-     "happened": 0.5559
+     "cases": 1736,
+     "said": 0.5497,
+     "happened": 0.5547
     },
     {
      "band": "60%-70%",
-     "cases": 1839,
-     "said": 0.6498,
-     "happened": 0.6726
+     "cases": 1811,
+     "said": 0.6484,
+     "happened": 0.6731
     },
     {
      "band": "70%-80%",
-     "cases": 2370,
-     "said": 0.7534,
-     "happened": 0.781
+     "cases": 2381,
+     "said": 0.7538,
+     "happened": 0.7598
     },
     {
      "band": "80%-90%",
-     "cases": 3045,
-     "said": 0.852,
-     "happened": 0.8791
+     "cases": 2892,
+     "said": 0.8521,
+     "happened": 0.8745
     },
     {
      "band": "90%-100%",
-     "cases": 4075,
-     "said": 0.94,
-     "happened": 0.9512
+     "cases": 4281,
+     "said": 0.9405,
+     "happened": 0.9479
     }
    ]
   }
@@ -302,11 +302,11 @@
  "prop_record": {
   "recorded": 1750,
   "voided": 51,
-  "settled": 1659,
-  "right": 900,
-  "wrong": 759,
+  "settled": 1684,
+  "right": 915,
+  "wrong": 769,
   "pushed": 0,
-  "expected_right": 997.3,
+  "expected_right": 1011.0,
   "markets": [
    "carries",
    "pass_attempts",
@@ -1353,11 +1353,11 @@
     "game": "CAR at TB",
     "recorded": 25,
     "voided": 0,
-    "settled": 0,
-    "right": 0,
-    "wrong": 0,
+    "settled": 25,
+    "right": 15,
+    "wrong": 10,
     "pushed": 0,
-    "expected_right": null
+    "expected_right": 13.7
    }
   ],
   "settled_props": [
@@ -25300,6 +25300,356 @@
     "status": "wrong",
     "actual": 0,
     "note": "role may have shrunk (FIXES 37)"
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Baker Mayfield",
+    "market": "pass_attempts",
+    "underdog_line": 29.5,
+    "our_side": "Lower",
+    "our_probability": 0.557,
+    "model": 29.1,
+    "status": "wrong",
+    "actual": 46,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Bryce Young",
+    "market": "pass_attempts",
+    "underdog_line": 33.5,
+    "our_side": "Lower",
+    "our_probability": 0.514,
+    "model": 34.2,
+    "status": "right",
+    "actual": 29,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Bucky Irving",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.543,
+    "model": 2.6,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Bucky Irving",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.57,
+    "model": 3.4,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Cade Otton",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.557,
+    "model": 2.5,
+    "status": "wrong",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Cade Otton",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.607,
+    "model": 4.0,
+    "status": "wrong",
+    "actual": 8,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Chris Godwin Jr.",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Higher",
+    "our_probability": 0.541,
+    "model": 3.2,
+    "status": "right",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Chris Godwin Jr.",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Higher",
+    "our_probability": 0.531,
+    "model": 5.4,
+    "status": "right",
+    "actual": 8,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Chuba Hubbard",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Higher",
+    "our_probability": 0.513,
+    "model": 3.0,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Chuba Hubbard",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.645,
+    "model": 3.6,
+    "status": "wrong",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Darren Waller",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.529,
+    "model": 2.7,
+    "status": "right",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Darren Waller",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.626,
+    "model": 3.8,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Emeka Egbuka",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.544,
+    "model": 3.6,
+    "status": "wrong",
+    "actual": 7,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Emeka Egbuka",
+    "market": "targets",
+    "underdog_line": 5.5,
+    "our_side": "Lower",
+    "our_probability": 0.519,
+    "model": 5.9,
+    "status": "wrong",
+    "actual": 9,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Jalen Coker",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Higher",
+    "our_probability": 0.563,
+    "model": 4.4,
+    "status": "right",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Jalen Coker",
+    "market": "targets",
+    "underdog_line": 6.5,
+    "our_side": "Lower",
+    "our_probability": 0.502,
+    "model": 7.1,
+    "status": "wrong",
+    "actual": 7,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "John Metchie III",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.583,
+    "model": 2.4,
+    "status": "wrong",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Kenny Gainwell",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.584,
+    "model": 2.3,
+    "status": "wrong",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Kenny Gainwell",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.526,
+    "model": 3.8,
+    "status": "wrong",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Ted Hurst III",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.523,
+    "model": 2.0,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Ted Hurst III",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Higher",
+    "our_probability": 0.514,
+    "model": 4.2,
+    "status": "right",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Tetairoa McMillan",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Higher",
+    "our_probability": 0.505,
+    "model": 5.0,
+    "status": "right",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Tetairoa McMillan",
+    "market": "targets",
+    "underdog_line": 7.5,
+    "our_side": "Lower",
+    "our_probability": 0.521,
+    "model": 7.9,
+    "status": "right",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Tommy Tremble",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.557,
+    "model": 2.5,
+    "status": "right",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "12",
+    "gameday": "2026-11-30",
+    "game": "CAR at TB",
+    "player": "Tommy Tremble",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.57,
+    "model": 3.4,
+    "status": "right",
+    "actual": 2,
+    "note": ""
    }
   ]
  },
@@ -25307,33 +25657,33 @@
   "gap": 2.0,
   "loud_settled": 168,
   "loud_right": 100,
-  "quiet_settled": 1491,
-  "quiet_right": 800,
+  "quiet_settled": 1516,
+  "quiet_right": 815,
   "loud_higher": 101,
-  "quiet_higher": 581,
+  "quiet_higher": 589,
   "resolves": false
  },
  "counts": {
-  "quiet_receiver_games": 12901,
-  "quiet_back_games": 2030
+  "quiet_receiver_games": 12905,
+  "quiet_back_games": 2032
  },
  "steadiness": {
   "receiver_share": {
    "correlation": 0.723,
-   "games": 14312
+   "games": 14332
   },
   "back_share": {
    "correlation": 0.756,
-   "games": 3661
+   "games": 3666
   },
   "qb_attempts": {
-   "correlation": 0.233,
-   "games": 1192
+   "correlation": 0.229,
+   "games": 1194
   }
  },
  "run_tendency": {
-  "team_games": 4778,
-  "correlation": 0.281,
+  "team_games": 4780,
+  "correlation": 0.28,
   "typical_miss": 0.082
  },
  "book": {
@@ -25353,31 +25703,31 @@
    "on_report": -0.21,
    "gap": 0.39
   },
-  "games_on_report": 1646,
-  "games_off_report": 6214
+  "games_on_report": 1652,
+  "games_off_report": 6222
  },
  "sides": {
   "higher": {
-   "settled": 682,
-   "claimed": 0.605,
-   "landed": 0.474,
-   "sd": -7.1
+   "settled": 690,
+   "claimed": 0.604,
+   "landed": 0.478,
+   "sd": -6.9
   },
   "lower": {
-   "settled": 977,
+   "settled": 994,
    "claimed": 0.598,
-   "landed": 0.591,
-   "sd": -0.5
+   "landed": 0.589,
+   "sd": -0.6
   }
  },
  "line_weight": {
-  "settled": 1659,
+  "settled": 1684,
   "shipped": 0.7,
-  "fitted": 0.356,
-  "low": 0.162,
-  "high": 0.555,
+  "fitted": 0.355,
+  "low": 0.165,
+  "high": 0.553,
   "fold_low": 0.311,
-  "fold_high": 0.386,
+  "fold_high": 0.385,
   "shipped_inside": false
  },
  "record_by_price": {
@@ -25412,36 +25762,36 @@
    }
   },
   "after": {
-   "settled": 970,
-   "games": 56,
+   "settled": 995,
+   "games": 57,
    "weeks": [
     9,
     10,
     11,
     12
    ],
-   "landed": 0.553,
-   "claimed": 0.586,
-   "always_lower": 0.571,
-   "brier": 0.2451,
+   "landed": 0.554,
+   "claimed": 0.585,
+   "always_lower": 0.566,
+   "brier": 0.2453,
    "sides": {
     "higher": {
-     "settled": 296,
-     "claimed": 0.574,
-     "landed": 0.47,
-     "sd": -3.7
+     "settled": 304,
+     "claimed": 0.573,
+     "landed": 0.48,
+     "sd": -3.3
     },
     "lower": {
-     "settled": 674,
-     "claimed": 0.591,
-     "landed": 0.589,
-     "sd": -0.1
+     "settled": 691,
+     "claimed": 0.59,
+     "landed": 0.586,
+     "sd": -0.2
     }
    }
   },
   "all": {
-   "settled": 1659,
-   "games": 86,
+   "settled": 1684,
+   "games": 87,
    "weeks": [
     6,
     7,
@@ -25451,22 +25801,22 @@
     11,
     12
    ],
-   "landed": 0.542,
-   "claimed": 0.601,
-   "always_lower": 0.564,
-   "brier": 0.2487,
+   "landed": 0.543,
+   "claimed": 0.6,
+   "always_lower": 0.561,
+   "brier": 0.2488,
    "sides": {
     "higher": {
-     "settled": 682,
-     "claimed": 0.605,
-     "landed": 0.474,
-     "sd": -7.1
+     "settled": 690,
+     "claimed": 0.604,
+     "landed": 0.478,
+     "sd": -6.9
     },
     "lower": {
-     "settled": 977,
+     "settled": 994,
      "claimed": 0.598,
-     "landed": 0.591,
-     "sd": -0.5
+     "landed": 0.589,
+     "sd": -0.6
     }
    }
   }
@@ -25476,7 +25826,7 @@
   "since": "2026-11-06T05:09:21+00:00",
   "markets": {
    "carries": {
-    "share": 0.344,
+    "share": 0.343,
     "all": {
      "settled": 126,
      "games": 44,
@@ -25497,57 +25847,57 @@
    "pass_attempts": {
     "share": 0.28,
     "all": {
-     "settled": 155,
-     "games": 85,
-     "fitted": 0.412,
-     "low": -0.17,
-     "high": 0.941,
+     "settled": 157,
+     "games": 86,
+     "fitted": 0.4,
+     "low": -0.183,
+     "high": 0.919,
      "shipped_inside": true
     },
     "since": {
-     "settled": 87,
-     "games": 50,
-     "fitted": 0.394,
-     "low": -0.294,
-     "high": 1.025,
+     "settled": 89,
+     "games": 51,
+     "fitted": 0.376,
+     "low": -0.387,
+     "high": 0.983,
      "shipped_inside": true
     }
    },
    "receptions": {
     "share": 0.148,
     "all": {
-     "settled": 739,
-     "games": 85,
-     "fitted": 0.469,
-     "low": 0.291,
-     "high": 0.639,
+     "settled": 751,
+     "games": 86,
+     "fitted": 0.478,
+     "low": 0.307,
+     "high": 0.653,
      "shipped_inside": false
     },
     "since": {
-     "settled": 447,
-     "games": 56,
-     "fitted": 0.439,
-     "low": 0.189,
-     "high": 0.688,
-     "shipped_inside": false
+     "settled": 459,
+     "games": 57,
+     "fitted": 0.456,
+     "low": 0.211,
+     "high": 0.706,
+     "shipped_inside": true
     }
    },
    "targets": {
-    "share": 0.228,
+    "share": 0.229,
     "all": {
-     "settled": 639,
-     "games": 84,
-     "fitted": 0.564,
-     "low": 0.327,
-     "high": 0.784,
+     "settled": 650,
+     "games": 85,
+     "fitted": 0.569,
+     "low": 0.334,
+     "high": 0.792,
      "shipped_inside": true
     },
     "since": {
-     "settled": 411,
-     "games": 55,
-     "fitted": 0.645,
-     "low": 0.309,
-     "high": 0.958,
+     "settled": 422,
+     "games": 56,
+     "fitted": 0.653,
+     "low": 0.308,
+     "high": 0.973,
      "shipped_inside": true
     }
    }
@@ -25562,22 +25912,22 @@
     "over": 0.476
    },
    "pass_attempts": {
-    "settled": 155,
-    "line_miss": 6.63,
-    "model_miss": 6.76,
+    "settled": 157,
+    "line_miss": 6.68,
+    "model_miss": 6.81,
     "over": 0.439
    },
    "receptions": {
-    "settled": 739,
+    "settled": 751,
     "line_miss": 1.56,
     "model_miss": 1.59,
-    "over": 0.456
+    "over": 0.459
    },
    "targets": {
-    "settled": 639,
-    "line_miss": 2.11,
+    "settled": 650,
+    "line_miss": 2.1,
     "model_miss": 2.08,
-    "over": 0.404
+    "over": 0.408
    }
   },
   "targets_by_week": [
@@ -25613,8 +25963,8 @@
    },
    {
     "week": 12,
-    "settled": 114,
-    "over": 0.404
+    "settled": 125,
+    "over": 0.424
    }
   ]
  },
@@ -25624,12 +25974,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 7860,
+    "games": 7874,
     "miss": 1.86,
     "lean": -0.52
    },
    "board": {
-    "games": 6325,
+    "games": 6336,
     "miss": 2.17,
     "lean": 0.17
    },
@@ -25640,14 +25990,14 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 7860,
+    "games": 7874,
     "miss": 1.49,
     "lean": -0.44
    },
    "board": {
-    "games": 6325,
+    "games": 6336,
     "miss": 1.67,
-    "lean": 0.01
+    "lean": 0.0
    },
    "under_floor": null
   },
@@ -25656,12 +26006,12 @@
    "floor_of": "carries",
    "shown_at": 5.0,
    "exam": {
-    "games": 2524,
+    "games": 2527,
     "miss": 3.86,
     "lean": -0.13
    },
    "board": {
-    "games": 2397,
+    "games": 2401,
     "miss": 4.09,
     "lean": 0.14
    },
