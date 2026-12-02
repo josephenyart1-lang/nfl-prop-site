@@ -690,6 +690,18 @@ function drawWeek(root, games) {
             "than usual in. After a demotion that is the role he no longer has.";
           lines.appendChild(warn);
         }
+        /* Every Higher leg, until FIXES 1a's forward read after week 16:
+           since the price change of 6 November, Higher legs have landed
+           about 49% against about 57% claimed, in every market, while
+           Lower legs land what they claim. Said, not priced in. */
+        if (l.side_note) {
+          const mark = document.createElement("div");
+          mark.className = "caution";
+          mark.textContent = l.side_note;
+          mark.title = "Higher legs have landed under their claim since 6 November. " +
+            "Three possible reasons are under test until 28 December; the price is unchanged.";
+          lines.appendChild(mark);
+        }
         /* Who he plays for, in his team's colour. The colours arrive
            already lifted to stay readable on this background, so a navy
            like Chicago's is published as a blue you can actually see.
