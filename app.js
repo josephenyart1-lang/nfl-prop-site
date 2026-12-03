@@ -702,6 +702,20 @@ function drawWeek(root, games) {
             "Three possible reasons are under test until 28 December; the price is unchanged.";
           lines.appendChild(mark);
         }
+        /* Pass attempts stay on the board, and receivers with fewer than six
+           games are shown, each with a warning: how such legs have landed on
+           the record, counted again at every build. Said, not priced in.
+           FIXES items 34 and 23, Joe, 3 December. */
+        if (l.warning) {
+          const w = document.createElement("div");
+          w.className = "caution";
+          w.textContent = l.warning;
+          w.title = l.market === "pass_attempts"
+            ? "The model's pass attempts have shown no edge on the record. Shown, not priced differently."
+            : "Fewer than six full games: priced from his games so far, the week's depth chart " +
+              "and his position, and kept on a record of its own.";
+          lines.appendChild(w);
+        }
         /* Who he plays for, in his team's colour. The colours arrive
            already lifted to stay readable on this background, so a navy
            like Chicago's is published as a blue you can actually see.
