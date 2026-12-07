@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 15:02 UTC",
+ "generated_at": "2026-12-07 18:58 UTC",
  "test_seasons": "2024-2026",
  "markets": [
   {
@@ -300,7 +300,7 @@
   }
  ],
  "prop_record": {
-  "recorded": 2014,
+  "recorded": 2015,
   "voided": 68,
   "settled": 1922,
   "right": 1051,
@@ -1519,7 +1519,7 @@
     "week": "13",
     "gameday": "2026-12-07",
     "game": "DAL at SEA",
-    "recorded": 19,
+    "recorded": 20,
     "voided": 0,
     "settled": 0,
     "right": 0,
@@ -29469,10 +29469,10 @@
   "shipped_inside": false
  },
  "record_by_price": {
-  "since": "2026-12-04T21:17:24+00:00",
-  "change": "targets share half reads the last three games' target share beside the ten (share_last3), which moves the targets number and its spread pool (FIXES 43)",
+  "since": "2026-12-07T17:54:52+00:00",
+  "change": "receiver legs priced from a spread pool that counts the games a receiver left early, less the ones a Rescue voids, which moves both markets' claims (FIXES 45)",
   "before": {
-   "settled": 1898,
+   "settled": 1922,
    "games": 100,
    "weeks": [
     6,
@@ -29486,48 +29486,24 @@
    ],
    "landed": 0.547,
    "claimed": 0.597,
-   "always_lower": 0.558,
-   "brier": 0.2479,
+   "always_lower": 0.556,
+   "brier": 0.2484,
    "sides": {
     "higher": {
-     "settled": 763,
+     "settled": 778,
      "claimed": 0.6,
-     "landed": 0.486,
+     "landed": 0.488,
      "sd": -6.5
     },
     "lower": {
-     "settled": 1135,
+     "settled": 1144,
      "claimed": 0.595,
-     "landed": 0.589,
-     "sd": -0.5
+     "landed": 0.587,
+     "sd": -0.6
     }
    }
   },
-  "after": {
-   "settled": 24,
-   "games": 8,
-   "weeks": [
-    13
-   ],
-   "landed": 0.5,
-   "claimed": 0.587,
-   "always_lower": 0.375,
-   "brier": 0.281,
-   "sides": {
-    "higher": {
-     "settled": 15,
-     "claimed": 0.585,
-     "landed": 0.6,
-     "sd": 0.1
-    },
-    "lower": {
-     "settled": 9,
-     "claimed": 0.591,
-     "landed": 0.333,
-     "sd": -1.6
-    }
-   }
-  },
+  "after": null,
   "all": {
    "settled": 1922,
    "games": 100,
@@ -29563,7 +29539,7 @@
  },
  "line_weight_by_market": {
   "shipped": 0.7,
-  "since": "2026-12-04T21:17:24+00:00",
+  "since": "2026-12-07T17:54:52+00:00",
   "markets": {
    "carries": {
     "share": 0.307,
@@ -29599,14 +29575,7 @@
      "high": 0.59,
      "shipped_inside": false
     },
-    "since": {
-     "settled": 13,
-     "games": 7,
-     "fitted": 0.193,
-     "low": -0.35,
-     "high": 1.485,
-     "shipped_inside": true
-    }
+    "since": null
    },
    "targets": {
     "share": 0.224,
@@ -29618,14 +29587,7 @@
      "high": 0.723,
      "shipped_inside": true
     },
-    "since": {
-     "settled": 11,
-     "games": 7,
-     "fitted": 0.287,
-     "low": -2.489,
-     "high": 1.225,
-     "shipped_inside": true
-    }
+    "since": null
    }
   }
  },
