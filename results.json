@@ -1,150 +1,150 @@
 {
- "generated_at": "2026-12-07 18:58 UTC",
+ "generated_at": "2026-12-08 15:02 UTC",
  "test_seasons": "2024-2026",
  "markets": [
   {
    "market": "Pass attempts",
    "who": "quarterbacks",
-   "games_tested": 1214,
+   "games_tested": 1215,
    "typical_value": 32.6,
-   "model_error": 6.05,
-   "naive_error": 6.34,
-   "flat_error": 6.58,
+   "model_error": 6.06,
+   "naive_error": 6.35,
+   "flat_error": 6.59,
    "ratio": 0.919,
-   "beats_naive_by": 0.295,
+   "beats_naive_by": 0.296,
    "typical_miss": 7.62,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 3120,
+     "cases": 3123,
      "said": 0.0783,
-     "happened": 0.076
+     "happened": 0.0759
     },
     {
      "band": "10%-20%",
-     "cases": 4273,
+     "cases": 4276,
      "said": 0.1462,
-     "happened": 0.1371
+     "happened": 0.137
     },
     {
      "band": "20%-30%",
-     "cases": 2938,
+     "cases": 2941,
      "said": 0.2493,
-     "happened": 0.2349
+     "happened": 0.2346
     },
     {
      "band": "30%-40%",
-     "cases": 2596,
+     "cases": 2598,
      "said": 0.3489,
-     "happened": 0.3317
+     "happened": 0.3314
     },
     {
      "band": "40%-50%",
-     "cases": 2367,
+     "cases": 2369,
      "said": 0.4449,
-     "happened": 0.4275
+     "happened": 0.4272
     },
     {
      "band": "50%-60%",
-     "cases": 2325,
+     "cases": 2327,
      "said": 0.5488,
-     "happened": 0.5234
+     "happened": 0.523
     },
     {
      "band": "60%-70%",
-     "cases": 2395,
+     "cases": 2397,
      "said": 0.6509,
-     "happened": 0.6284
+     "happened": 0.6279
     },
     {
      "band": "70%-80%",
-     "cases": 2485,
+     "cases": 2487,
      "said": 0.7513,
-     "happened": 0.7408
+     "happened": 0.7402
     },
     {
      "band": "80%-90%",
-     "cases": 3879,
+     "cases": 3882,
      "said": 0.8523,
-     "happened": 0.8461
+     "happened": 0.8454
     },
     {
      "band": "90%-100%",
-     "cases": 1544,
+     "cases": 1545,
      "said": 0.9142,
-     "happened": 0.921
+     "happened": 0.9204
     }
    ]
   },
   {
    "market": "Carries",
    "who": "running backs",
-   "games_tested": 2572,
+   "games_tested": 2576,
    "typical_value": 11.4,
    "model_error": 3.87,
    "naive_error": 3.99,
    "flat_error": 5.38,
    "ratio": 0.72,
-   "beats_naive_by": 0.118,
+   "beats_naive_by": 0.12,
    "typical_miss": 5.14,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 5959,
+     "cases": 5968,
      "said": 0.0756,
-     "happened": 0.079
+     "happened": 0.0793
     },
     {
      "band": "10%-20%",
-     "cases": 7601,
+     "cases": 7613,
      "said": 0.1459,
-     "happened": 0.1521
+     "happened": 0.1522
     },
     {
      "band": "20%-30%",
-     "cases": 4524,
+     "cases": 4531,
      "said": 0.2491,
      "happened": 0.2569
     },
     {
      "band": "30%-40%",
-     "cases": 3842,
+     "cases": 3849,
      "said": 0.3475,
-     "happened": 0.3584
+     "happened": 0.3583
     },
     {
      "band": "40%-50%",
-     "cases": 3222,
+     "cases": 3227,
      "said": 0.4465,
-     "happened": 0.4624
+     "happened": 0.4623
     },
     {
      "band": "50%-60%",
-     "cases": 2676,
+     "cases": 2680,
      "said": 0.5496,
-     "happened": 0.5725
+     "happened": 0.5724
     },
     {
      "band": "60%-70%",
-     "cases": 3042,
+     "cases": 3046,
      "said": 0.6496,
-     "happened": 0.6815
+     "happened": 0.6812
     },
     {
      "band": "70%-80%",
-     "cases": 3384,
-     "said": 0.749,
+     "cases": 3389,
+     "said": 0.7489,
      "happened": 0.7825
     },
     {
      "band": "80%-90%",
-     "cases": 4684,
+     "cases": 4692,
      "said": 0.8552,
-     "happened": 0.8841
+     "happened": 0.8843
     },
     {
      "band": "90%-100%",
-     "cases": 4790,
+     "cases": 4797,
      "said": 0.9354,
      "happened": 0.9489
     }
@@ -153,7 +153,7 @@
   {
    "market": "Targets",
    "who": "receivers and backs",
-   "games_tested": 8016,
+   "games_tested": 8025,
    "typical_value": 5.0,
    "model_error": 1.83,
    "naive_error": 1.96,
@@ -164,137 +164,137 @@
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4987,
-     "said": 0.0725,
-     "happened": 0.0674
+     "cases": 5247,
+     "said": 0.0741,
+     "happened": 0.0629
     },
     {
      "band": "10%-20%",
-     "cases": 5639,
-     "said": 0.1452,
-     "happened": 0.1266
+     "cases": 5232,
+     "said": 0.1463,
+     "happened": 0.1248
     },
     {
      "band": "20%-30%",
-     "cases": 3221,
-     "said": 0.2462,
-     "happened": 0.2347
+     "cases": 3357,
+     "said": 0.2455,
+     "happened": 0.2291
     },
     {
      "band": "30%-40%",
-     "cases": 2405,
+     "cases": 2436,
      "said": 0.3478,
-     "happened": 0.3177
+     "happened": 0.3206
     },
     {
      "band": "40%-50%",
-     "cases": 2104,
-     "said": 0.4489,
-     "happened": 0.4515
+     "cases": 2049,
+     "said": 0.4482,
+     "happened": 0.4446
     },
     {
      "band": "50%-60%",
-     "cases": 1880,
-     "said": 0.5543,
-     "happened": 0.5479
+     "cases": 2047,
+     "said": 0.5526,
+     "happened": 0.5398
     },
     {
      "band": "60%-70%",
-     "cases": 2256,
-     "said": 0.6496,
-     "happened": 0.6582
+     "cases": 2129,
+     "said": 0.6476,
+     "happened": 0.651
     },
     {
      "band": "70%-80%",
-     "cases": 2493,
-     "said": 0.7507,
-     "happened": 0.7393
+     "cases": 2566,
+     "said": 0.7531,
+     "happened": 0.7323
     },
     {
      "band": "80%-90%",
-     "cases": 4064,
-     "said": 0.8543,
-     "happened": 0.8536
+     "cases": 4153,
+     "said": 0.8542,
+     "happened": 0.8543
     },
     {
      "band": "90%-100%",
-     "cases": 6929,
-     "said": 0.9507,
-     "happened": 0.9475
+     "cases": 6775,
+     "said": 0.952,
+     "happened": 0.9482
     }
    ]
   },
   {
    "market": "Receptions",
    "who": "receivers and backs",
-   "games_tested": 8016,
+   "games_tested": 8025,
    "typical_value": 3.4,
    "model_error": 1.48,
    "naive_error": 1.54,
    "flat_error": 1.76,
-   "ratio": 0.844,
+   "ratio": 0.845,
    "beats_naive_by": 0.056,
    "typical_miss": 1.99,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4406,
-     "said": 0.067,
-     "happened": 0.0672
+     "cases": 4645,
+     "said": 0.0695,
+     "happened": 0.0652
     },
     {
      "band": "10%-20%",
-     "cases": 4291,
-     "said": 0.1436,
-     "happened": 0.1473
+     "cases": 4041,
+     "said": 0.1455,
+     "happened": 0.1418
     },
     {
      "band": "20%-30%",
-     "cases": 2578,
-     "said": 0.2483,
-     "happened": 0.2382
+     "cases": 2545,
+     "said": 0.2471,
+     "happened": 0.2338
     },
     {
      "band": "30%-40%",
-     "cases": 2119,
-     "said": 0.3491,
-     "happened": 0.3738
+     "cases": 2001,
+     "said": 0.3494,
+     "happened": 0.3603
     },
     {
      "band": "40%-50%",
-     "cases": 1708,
-     "said": 0.4489,
-     "happened": 0.4584
+     "cases": 1845,
+     "said": 0.4485,
+     "happened": 0.4531
     },
     {
      "band": "50%-60%",
-     "cases": 1686,
-     "said": 0.5491,
-     "happened": 0.5771
+     "cases": 1732,
+     "said": 0.5514,
+     "happened": 0.5652
     },
     {
      "band": "60%-70%",
-     "cases": 1756,
+     "cases": 1765,
      "said": 0.652,
-     "happened": 0.6782
+     "happened": 0.6844
     },
     {
      "band": "70%-80%",
-     "cases": 2380,
-     "said": 0.7521,
-     "happened": 0.7773
+     "cases": 2339,
+     "said": 0.7544,
+     "happened": 0.7696
     },
     {
      "band": "80%-90%",
-     "cases": 2922,
-     "said": 0.8514,
-     "happened": 0.8812
+     "cases": 2953,
+     "said": 0.8529,
+     "happened": 0.8838
     },
     {
      "band": "90%-100%",
-     "cases": 4151,
-     "said": 0.9425,
-     "happened": 0.9535
+     "cases": 4132,
+     "said": 0.9415,
+     "happened": 0.954
     }
    ]
   }
@@ -302,11 +302,11 @@
  "prop_record": {
   "recorded": 2015,
   "voided": 68,
-  "settled": 1922,
-  "right": 1051,
-  "wrong": 871,
+  "settled": 1942,
+  "right": 1065,
+  "wrong": 877,
   "pushed": 0,
-  "expected_right": 1147.8,
+  "expected_right": 1159.0,
   "markets": [
    "carries",
    "pass_attempts",
@@ -1521,11 +1521,11 @@
     "game": "DAL at SEA",
     "recorded": 20,
     "voided": 0,
-    "settled": 0,
-    "right": 0,
-    "wrong": 0,
+    "settled": 20,
+    "right": 14,
+    "wrong": 6,
     "pushed": 0,
-    "expected_right": null
+    "expected_right": 11.2
    }
   ],
   "settled_props": [
@@ -29388,6 +29388,286 @@
     "status": "right",
     "actual": 2,
     "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "AJ Barner",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Higher",
+    "our_probability": 0.56,
+    "model": 5.5,
+    "status": "wrong",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "AJ Barner",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Higher",
+    "our_probability": 0.513,
+    "model": 2.9,
+    "status": "wrong",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Brevyn Spann-Ford",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Lower",
+    "our_probability": 0.536,
+    "model": 1.8,
+    "status": "wrong",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "CeeDee Lamb",
+    "market": "receptions",
+    "underdog_line": 7.5,
+    "our_side": "Lower",
+    "our_probability": 0.553,
+    "model": 7.4,
+    "status": "right",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "CeeDee Lamb",
+    "market": "targets",
+    "underdog_line": 12.5,
+    "our_side": "Lower",
+    "our_probability": 0.66,
+    "model": 11.0,
+    "status": "right",
+    "actual": 9,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Cooper Kupp",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.529,
+    "model": 2.6,
+    "status": "right",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Cooper Kupp",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.556,
+    "model": 4.4,
+    "status": "right",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Dak Prescott",
+    "market": "pass_attempts",
+    "underdog_line": 37.5,
+    "our_side": "Lower",
+    "our_probability": 0.587,
+    "model": 36.2,
+    "status": "right",
+    "actual": 24,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "George Pickens",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Higher",
+    "our_probability": 0.571,
+    "model": 5.4,
+    "status": "wrong",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "George Pickens",
+    "market": "targets",
+    "underdog_line": 8.5,
+    "our_side": "Lower",
+    "our_probability": 0.577,
+    "model": 8.1,
+    "status": "right",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Javonte Williams",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.557,
+    "model": 2.4,
+    "status": "wrong",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Javonte Williams",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.521,
+    "model": 3.7,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Jaxon Smith-Njigba",
+    "market": "receptions",
+    "underdog_line": 7.5,
+    "our_side": "Lower",
+    "our_probability": 0.575,
+    "model": 7.2,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Jaxon Smith-Njigba",
+    "market": "targets",
+    "underdog_line": 12.5,
+    "our_side": "Lower",
+    "our_probability": 0.691,
+    "model": 10.6,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Rashid Shaheed",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Higher",
+    "our_probability": 0.545,
+    "model": 4.3,
+    "status": "wrong",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Rashid Shaheed",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.548,
+    "model": 2.1,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Ryan Flournoy",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Higher",
+    "our_probability": 0.541,
+    "model": 3.1,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Ryan Flournoy",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Higher",
+    "our_probability": 0.556,
+    "model": 4.4,
+    "status": "right",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Sam Darnold",
+    "market": "pass_attempts",
+    "underdog_line": 31.5,
+    "our_side": "Lower",
+    "our_probability": 0.521,
+    "model": 32.0,
+    "status": "right",
+    "actual": 14,
+    "note": ""
+   },
+   {
+    "week": "13",
+    "gameday": "2026-12-07",
+    "game": "DAL at SEA",
+    "player": "Zach Charbonnet",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.534,
+    "model": 2.0,
+    "status": "right",
+    "actual": 2,
+    "note": ""
    }
   ]
  },
@@ -29395,32 +29675,32 @@
   "gap": 2.0,
   "loud_settled": 180,
   "loud_right": 107,
-  "quiet_settled": 1742,
-  "quiet_right": 944,
+  "quiet_settled": 1762,
+  "quiet_right": 958,
   "loud_higher": 112,
-  "quiet_higher": 666,
+  "quiet_higher": 674,
   "resolves": false
  },
  "counts": {
-  "quiet_receiver_games": 12982,
-  "quiet_back_games": 2045
+  "quiet_receiver_games": 12990,
+  "quiet_back_games": 2046
  },
  "steadiness": {
   "receiver_share": {
    "correlation": 0.724,
-   "games": 14591
+   "games": 14612
   },
   "back_share": {
    "correlation": 0.756,
-   "games": 3729
+   "games": 3735
   },
   "qb_attempts": {
-   "correlation": 0.23,
-   "games": 1214
+   "correlation": 0.229,
+   "games": 1215
   }
  },
  "run_tendency": {
-  "team_games": 4806,
+  "team_games": 4808,
   "correlation": 0.28,
   "typical_miss": 0.082
  },
@@ -29433,47 +29713,47 @@
  "injury": {
   "told": {
    "off_report": -0.57,
-   "on_report": -0.33,
+   "on_report": -0.32,
    "gap": 0.25
   },
   "untold": {
    "off_report": -0.6,
-   "on_report": -0.23,
+   "on_report": -0.22,
    "gap": 0.38
   },
-  "games_on_report": 1702,
-  "games_off_report": 6314
+  "games_on_report": 1704,
+  "games_off_report": 6321
  },
  "sides": {
   "higher": {
-   "settled": 778,
-   "claimed": 0.6,
-   "landed": 0.488,
-   "sd": -6.5
+   "settled": 786,
+   "claimed": 0.599,
+   "landed": 0.489,
+   "sd": -6.4
   },
   "lower": {
-   "settled": 1144,
+   "settled": 1156,
    "claimed": 0.595,
-   "landed": 0.587,
-   "sd": -0.6
+   "landed": 0.589,
+   "sd": -0.4
   }
  },
  "line_weight": {
-  "settled": 1922,
+  "settled": 1942,
   "shipped": 0.7,
-  "fitted": 0.344,
-  "low": 0.161,
-  "high": 0.528,
-  "fold_low": 0.304,
-  "fold_high": 0.371,
+  "fitted": 0.353,
+  "low": 0.173,
+  "high": 0.536,
+  "fold_low": 0.313,
+  "fold_high": 0.38,
   "shipped_inside": false
  },
  "record_by_price": {
   "since": "2026-12-07T17:54:52+00:00",
   "change": "receiver legs priced from a spread pool that counts the games a receiver left early, less the ones a Rescue voids, which moves both markets' claims (FIXES 45)",
   "before": {
-   "settled": 1922,
-   "games": 100,
+   "settled": 1941,
+   "games": 101,
    "weeks": [
     6,
     7,
@@ -29484,29 +29764,47 @@
     12,
     13
    ],
-   "landed": 0.547,
+   "landed": 0.549,
    "claimed": 0.597,
-   "always_lower": 0.556,
-   "brier": 0.2484,
+   "always_lower": 0.558,
+   "brier": 0.2481,
    "sides": {
     "higher": {
-     "settled": 778,
-     "claimed": 0.6,
-     "landed": 0.488,
-     "sd": -6.5
+     "settled": 786,
+     "claimed": 0.599,
+     "landed": 0.489,
+     "sd": -6.4
     },
     "lower": {
-     "settled": 1144,
+     "settled": 1155,
      "claimed": 0.595,
-     "landed": 0.587,
-     "sd": -0.6
+     "landed": 0.59,
+     "sd": -0.4
     }
    }
   },
-  "after": null,
+  "after": {
+   "settled": 1,
+   "games": 1,
+   "weeks": [
+    13
+   ],
+   "landed": 0.0,
+   "claimed": 0.536,
+   "always_lower": 0.0,
+   "brier": 0.2873,
+   "sides": {
+    "lower": {
+     "settled": 1,
+     "claimed": 0.536,
+     "landed": 0.0,
+     "sd": -1.1
+    }
+   }
+  },
   "all": {
-   "settled": 1922,
-   "games": 100,
+   "settled": 1942,
+   "games": 101,
    "weeks": [
     6,
     7,
@@ -29517,22 +29815,22 @@
     12,
     13
    ],
-   "landed": 0.547,
+   "landed": 0.548,
    "claimed": 0.597,
-   "always_lower": 0.556,
-   "brier": 0.2484,
+   "always_lower": 0.558,
+   "brier": 0.2481,
    "sides": {
     "higher": {
-     "settled": 778,
-     "claimed": 0.6,
-     "landed": 0.488,
-     "sd": -6.5
+     "settled": 786,
+     "claimed": 0.599,
+     "landed": 0.489,
+     "sd": -6.4
     },
     "lower": {
-     "settled": 1144,
+     "settled": 1156,
      "claimed": 0.595,
-     "landed": 0.587,
-     "sd": -0.6
+     "landed": 0.589,
+     "sd": -0.4
     }
    }
   }
@@ -29542,7 +29840,7 @@
   "since": "2026-12-07T17:54:52+00:00",
   "markets": {
    "carries": {
-    "share": 0.307,
+    "share": 0.306,
     "all": {
      "settled": 126,
      "games": 44,
@@ -29556,35 +29854,35 @@
    "pass_attempts": {
     "share": 0.316,
     "all": {
-     "settled": 179,
-     "games": 99,
-     "fitted": 0.401,
-     "low": -0.084,
-     "high": 0.826,
+     "settled": 181,
+     "games": 100,
+     "fitted": 0.408,
+     "low": -0.071,
+     "high": 0.834,
      "shipped_inside": true
     },
     "since": null
    },
    "receptions": {
-    "share": 0.152,
+    "share": 0.153,
     "all": {
-     "settled": 871,
-     "games": 99,
+     "settled": 881,
+     "games": 100,
      "fitted": 0.428,
-     "low": 0.262,
-     "high": 0.59,
+     "low": 0.259,
+     "high": 0.591,
      "shipped_inside": false
     },
     "since": null
    },
    "targets": {
-    "share": 0.224,
+    "share": 0.226,
     "all": {
-     "settled": 746,
-     "games": 98,
-     "fitted": 0.51,
-     "low": 0.279,
-     "high": 0.723,
+     "settled": 754,
+     "games": 99,
+     "fitted": 0.536,
+     "low": 0.307,
+     "high": 0.76,
      "shipped_inside": true
     },
     "since": null
@@ -29600,22 +29898,22 @@
     "over": 0.476
    },
    "pass_attempts": {
-    "settled": 179,
-    "line_miss": 6.47,
-    "model_miss": 6.58,
-    "over": 0.453
+    "settled": 181,
+    "line_miss": 6.57,
+    "model_miss": 6.68,
+    "over": 0.448
    },
    "receptions": {
-    "settled": 871,
+    "settled": 881,
     "line_miss": 1.54,
     "model_miss": 1.56,
-    "over": 0.467
+    "over": 0.468
    },
    "targets": {
-    "settled": 746,
-    "line_miss": 2.1,
+    "settled": 754,
+    "line_miss": 2.11,
     "model_miss": 2.08,
-    "over": 0.409
+    "over": 0.406
    }
   },
   "targets_by_week": [
@@ -29656,8 +29954,8 @@
    },
    {
     "week": 13,
-    "settled": 96,
-    "over": 0.417
+    "settled": 104,
+    "over": 0.394
    }
   ]
  },
@@ -29667,12 +29965,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 8016,
+    "games": 8025,
     "miss": 1.83,
     "lean": -0.5
    },
    "board": {
-    "games": 6399,
+    "games": 6407,
     "miss": 2.11,
     "lean": 0.12
    },
@@ -29683,12 +29981,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 8016,
+    "games": 8025,
     "miss": 1.48,
     "lean": -0.43
    },
    "board": {
-    "games": 6399,
+    "games": 6407,
     "miss": 1.66,
     "lean": -0.06
    },
@@ -29699,12 +29997,12 @@
    "floor_of": "carries",
    "shown_at": 5.0,
    "exam": {
-    "games": 2572,
+    "games": 2576,
     "miss": 3.87,
     "lean": -0.14
    },
    "board": {
-    "games": 2442,
+    "games": 2446,
     "miss": 4.11,
     "lean": 0.14
    },
