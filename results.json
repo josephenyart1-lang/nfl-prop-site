@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 15:02 UTC",
+ "generated_at": "2026-12-10 01:27 UTC",
  "test_seasons": "2024-2026",
  "markets": [
   {
@@ -300,7 +300,7 @@
   }
  ],
  "prop_record": {
-  "recorded": 2015,
+  "recorded": 2036,
   "voided": 68,
   "settled": 1942,
   "right": 1065,
@@ -313,7 +313,7 @@
    "receptions",
    "targets"
   ],
-  "weeks": 8,
+  "weeks": 9,
   "games": [
    {
     "week": "6",
@@ -1526,6 +1526,18 @@
     "wrong": 6,
     "pushed": 0,
     "expected_right": 11.2
+   },
+   {
+    "week": "14",
+    "gameday": "2026-12-10",
+    "game": "MIN at NE",
+    "recorded": 21,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
    }
   ],
   "settled_props": [
