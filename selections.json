@@ -915,98 +915,98 @@
    "gameday": "2026-12-19",
    "kickoff": "17:00",
    "game": "SEA at PHI",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-19",
    "kickoff": "20:20",
    "game": "CHI at BUF",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "ATL at WAS",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "BAL at PIT",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "CIN at CAR",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "CLE at NYG",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "IND at TEN",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "JAX at HOU",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "MIA at GB",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "13:00",
    "game": "NO at TB",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "16:05",
    "game": "NYJ at ARI",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "16:25",
    "game": "DAL at LA",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "16:25",
    "game": "DEN at LV",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
    "gameday": "2026-12-20",
    "kickoff": "20:20",
    "game": "DET at MIN",
-   "played": false
+   "played": true
   },
   {
    "week": 15,
@@ -1390,7 +1390,7 @@
   "TEN": "#4495D2",
   "WAS": "#da5656"
  },
- "generated_at": "2026-12-19 16:06 UTC",
+ "generated_at": "2026-12-21 15:03 UTC",
  "as_of": "2026-12-19 16:05",
  "selections": [
   {
@@ -1441,7 +1441,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "6",
@@ -1541,7 +1541,7 @@
    "status": "right",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "6",
@@ -1691,7 +1691,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -1866,7 +1866,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -2391,7 +2391,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -2716,7 +2716,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -2841,7 +2841,7 @@
    "status": "wrong",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -3441,7 +3441,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -3641,7 +3641,7 @@
    "status": "wrong",
    "actual": 48,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -4441,7 +4441,7 @@
    "status": "wrong",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -4491,7 +4491,7 @@
    "status": "wrong",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -4866,7 +4866,7 @@
    "status": "right",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -5166,7 +5166,7 @@
    "status": "right",
    "actual": 24,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -5616,7 +5616,7 @@
    "status": "right",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -5691,7 +5691,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -6191,7 +6191,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -6341,7 +6341,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -6616,7 +6616,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -6816,7 +6816,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -6891,7 +6891,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -7666,7 +7666,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -8366,7 +8366,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -8516,7 +8516,7 @@
    "status": "right",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -8866,7 +8866,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -8916,7 +8916,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -9466,7 +9466,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "7",
@@ -9941,7 +9941,7 @@
    "status": "wrong",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -10241,7 +10241,7 @@
    "status": "wrong",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -10666,7 +10666,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -10791,7 +10791,7 @@
    "status": "right",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -11191,7 +11191,7 @@
    "status": "right",
    "actual": 3,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -11691,7 +11691,7 @@
    "status": "right",
    "actual": 24,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -11941,7 +11941,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -12091,7 +12091,7 @@
    "status": "right",
    "actual": 1,
    "note": "Graded right on 2026-11-05, on Joe's call; voided 2026-11-02 as \"Underdog voids a player injured before halftime\". Underdog rescues only a Higher pick and grades a Lower one on final stats (help centre, What happens if my player gets injured?, 14 Sep 2026). Hurt on the 10:04 Q1 incompletion, threw 1; Huntley and Fagnano finished. FIXES item 16.",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -12316,7 +12316,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -12491,7 +12491,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -13166,7 +13166,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -13516,7 +13516,7 @@
    "status": "wrong",
    "actual": 14,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -13591,7 +13591,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -13766,7 +13766,7 @@
    "status": "right",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -13966,7 +13966,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -14216,7 +14216,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -14741,7 +14741,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -14866,7 +14866,7 @@
    "status": "wrong",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -15316,7 +15316,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -15516,7 +15516,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -15741,7 +15741,7 @@
    "status": "right",
    "actual": 20,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -15941,7 +15941,7 @@
    "status": "wrong",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -16291,7 +16291,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -16666,7 +16666,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -16941,7 +16941,7 @@
    "status": "right",
    "actual": 48,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -17266,7 +17266,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -17666,7 +17666,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "8",
@@ -18116,7 +18116,7 @@
    "status": "wrong",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -18316,7 +18316,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -18916,7 +18916,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -18991,7 +18991,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -19741,7 +19741,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -19816,7 +19816,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -19841,7 +19841,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -20291,7 +20291,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -20316,7 +20316,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -21166,7 +21166,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -21266,7 +21266,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -21466,7 +21466,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -21491,7 +21491,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -21766,7 +21766,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -21841,7 +21841,7 @@
    "status": "right",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -22541,7 +22541,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -22641,7 +22641,7 @@
    "status": "right",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -22966,7 +22966,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -23241,7 +23241,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -23491,7 +23491,7 @@
    "status": "right",
    "actual": 19,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -23516,7 +23516,7 @@
    "status": "wrong",
    "actual": 34,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -23791,7 +23791,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -23966,7 +23966,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -24141,7 +24141,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -24291,7 +24291,7 @@
    "status": "right",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -25066,7 +25066,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "9",
@@ -25591,7 +25591,7 @@
    "status": "wrong",
    "actual": 36,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -25616,7 +25616,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -26216,7 +26216,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -26241,7 +26241,7 @@
    "status": "wrong",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -26516,7 +26516,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -26991,7 +26991,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -27016,7 +27016,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -27141,7 +27141,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -27716,7 +27716,7 @@
    "status": "right",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -27991,7 +27991,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -28316,7 +28316,7 @@
    "status": "wrong",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -28341,7 +28341,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -28666,7 +28666,7 @@
    "status": "wrong",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -28766,7 +28766,7 @@
    "status": "wrong",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -29141,7 +29141,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -29216,7 +29216,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -29491,7 +29491,7 @@
    "status": "right",
    "actual": 4,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -29766,7 +29766,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -29941,7 +29941,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -30316,7 +30316,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -30866,7 +30866,7 @@
    "status": "void",
    "actual": null,
    "note": "not his game: his MIN at GB card matched a stale LV row (FIXES 39)",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -31041,7 +31041,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -31166,7 +31166,7 @@
    "status": "wrong",
    "actual": 51,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -31391,7 +31391,7 @@
    "status": "wrong",
    "actual": 49,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -31466,7 +31466,7 @@
    "status": "right",
    "actual": 18,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "10",
@@ -31691,7 +31691,7 @@
    "status": "wrong",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -31766,7 +31766,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -32191,7 +32191,7 @@
    "status": "void",
    "actual": null,
    "note": "did not play: inactive with a back injury (Cardinals site; nflverse roster INA; no snaps) (recorded: priced from team form)",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -32266,7 +32266,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -32491,7 +32491,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -32666,7 +32666,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -33291,7 +33291,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -33541,7 +33541,7 @@
    "status": "right",
    "actual": 47,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -33591,7 +33591,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -33741,7 +33741,7 @@
    "status": "right",
    "actual": 37,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -34191,7 +34191,7 @@
    "status": "wrong",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -34316,7 +34316,7 @@
    "status": "right",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -34441,7 +34441,7 @@
    "status": "right",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -34666,7 +34666,7 @@
    "status": "right",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -34791,7 +34791,7 @@
    "status": "wrong",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -35266,7 +35266,7 @@
    "status": "right",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -35341,7 +35341,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -35366,7 +35366,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -35416,7 +35416,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -35616,7 +35616,7 @@
    "status": "right",
    "actual": 21,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -35841,7 +35841,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -36216,7 +36216,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -36366,7 +36366,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -36491,7 +36491,7 @@
    "status": "right",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -37091,7 +37091,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -37116,7 +37116,7 @@
    "status": "right",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "11",
@@ -37441,7 +37441,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -37616,7 +37616,7 @@
    "status": "wrong",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -37791,7 +37791,7 @@
    "status": "right",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -38066,7 +38066,7 @@
    "status": "right",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -38366,7 +38366,7 @@
    "status": "wrong",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -38541,7 +38541,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -38816,7 +38816,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -39066,7 +39066,7 @@
    "status": "right",
    "actual": 31,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -39191,7 +39191,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -39641,7 +39641,7 @@
    "status": "wrong",
    "actual": 15,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -40091,7 +40091,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -40166,7 +40166,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -40241,7 +40241,7 @@
    "status": "wrong",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -40366,7 +40366,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -40966,7 +40966,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -41041,7 +41041,7 @@
    "status": "wrong",
    "actual": 15,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -41741,7 +41741,7 @@
    "status": "wrong",
    "actual": 22,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -42041,7 +42041,7 @@
    "status": "wrong",
    "actual": 19,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -42191,7 +42191,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -42216,7 +42216,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -42366,7 +42366,7 @@
    "status": "right",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -42841,7 +42841,7 @@
    "status": "right",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -42991,7 +42991,7 @@
    "status": "wrong",
    "actual": 40,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -43166,7 +43166,7 @@
    "status": "void",
    "actual": null,
    "note": "did not play on 2026-11-29: no offense, defense or special-teams snaps in the snap counts; voided on Joe's word 2026-12-02",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -43616,7 +43616,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -43791,7 +43791,7 @@
    "status": "right",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -44166,7 +44166,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -44341,7 +44341,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -44541,7 +44541,7 @@
    "status": "wrong",
    "actual": 46,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -44566,7 +44566,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "12",
@@ -45466,7 +45466,7 @@
    "status": "wrong",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -45491,7 +45491,7 @@
    "status": "right",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -45966,7 +45966,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -46166,7 +46166,7 @@
    "status": "wrong",
    "actual": 25,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -46216,7 +46216,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -46491,7 +46491,7 @@
    "status": "right",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -47016,7 +47016,7 @@
    "status": "right",
    "actual": 46,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -47116,7 +47116,7 @@
    "status": "wrong",
    "actual": 21,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -47466,7 +47466,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -47541,7 +47541,7 @@
    "status": "void",
    "actual": null,
    "note": "Rescue: Higher pick on a quarterback with no second-half play (1 attempt, last named Q1 12:38, play-by-play). Underdog refunds it. Voided 2026-12-06 on Joe's call; FIXES item 16.",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -47791,7 +47791,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -47816,7 +47816,7 @@
    "status": "right",
    "actual": 2,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "13",
@@ -47841,7 +47841,7 @@
    "status": "right",
    "actual": 2,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "13",
@@ -48116,7 +48116,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -48416,7 +48416,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -48766,7 +48766,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -49091,7 +49091,7 @@
    "status": "right",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -49116,7 +49116,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -49391,7 +49391,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -49591,7 +49591,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -49991,7 +49991,7 @@
    "status": "right",
    "actual": 25,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -50241,7 +50241,7 @@
    "status": "wrong",
    "actual": 10,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "13",
@@ -50266,7 +50266,7 @@
    "status": "wrong",
    "actual": 10,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "13",
@@ -50291,7 +50291,7 @@
    "status": "right",
    "actual": 28,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -50516,7 +50516,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -50716,7 +50716,7 @@
    "status": "wrong",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -50966,7 +50966,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -51216,7 +51216,7 @@
    "status": "void",
    "actual": 4,
    "note": "Rescue: Higher pick on a quarterback with no second-half play (injured Q1 14:00, returned Q1 06:00, last named Q1 00:45, play-by-play; graded wrong before departures.py stopped counting a first-half return note as playing on). Underdog refunds it. Voided 2026-12-06 on Joe's call; FIXES item 16.",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -51566,7 +51566,7 @@
    "status": "right",
    "actual": 24,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -51841,7 +51841,7 @@
    "status": "right",
    "actual": 14,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "13",
@@ -52141,7 +52141,7 @@
    "status": "right",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -52391,7 +52391,7 @@
    "status": "wrong",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -52416,7 +52416,7 @@
    "status": "right",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -52841,7 +52841,7 @@
    "status": "right",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -53041,7 +53041,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -53066,7 +53066,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -53416,7 +53416,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -53816,7 +53816,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -53991,7 +53991,7 @@
    "status": "right",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -54341,7 +54341,7 @@
    "status": "wrong",
    "actual": 50,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -54491,7 +54491,7 @@
    "status": "right",
    "actual": 17,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -54866,7 +54866,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -54991,7 +54991,7 @@
    "status": "wrong",
    "actual": 18,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -55441,7 +55441,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -55591,7 +55591,7 @@
    "status": "wrong",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -55866,7 +55866,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -56166,7 +56166,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -56391,7 +56391,7 @@
    "status": "right",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -56466,7 +56466,7 @@
    "status": "right",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -56716,7 +56716,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -56991,7 +56991,7 @@
    "status": "right",
    "actual": 3,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "14",
@@ -57016,7 +57016,7 @@
    "status": "right",
    "actual": 5,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "14",
@@ -57391,7 +57391,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -57616,7 +57616,7 @@
    "status": "right",
    "actual": 18,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -57641,7 +57641,7 @@
    "status": "wrong",
    "actual": 47,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -57891,7 +57891,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -58216,7 +58216,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -58541,7 +58541,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -59016,7 +59016,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "14",
@@ -59166,7 +59166,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -59191,7 +59191,7 @@
    "status": "right",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -59441,7 +59441,7 @@
    "status": "right",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -59663,10 +59663,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -59688,8 +59688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -59713,8 +59713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -59738,8 +59738,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -59763,8 +59763,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -59788,8 +59788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -59813,8 +59813,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -59838,8 +59838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -59863,10 +59863,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -59888,8 +59888,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -59913,8 +59913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -59938,8 +59938,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -59963,8 +59963,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -59988,8 +59988,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -60013,8 +60013,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -60038,8 +60038,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60063,8 +60063,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -60088,8 +60088,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60113,8 +60113,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -60138,8 +60138,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -60163,8 +60163,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60188,8 +60188,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -60213,8 +60213,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -60238,8 +60238,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -60263,8 +60263,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -60288,8 +60288,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -60313,10 +60313,10 @@
    "priced_from": "team form",
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 24,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -60338,8 +60338,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -60363,8 +60363,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -60388,8 +60388,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -60413,10 +60413,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -60438,8 +60438,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -60463,8 +60463,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -60488,10 +60488,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -60513,8 +60513,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -60538,8 +60538,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -60563,8 +60563,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -60588,8 +60588,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -60613,8 +60613,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -60638,8 +60638,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -60663,8 +60663,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -60688,8 +60688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -60713,8 +60713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -60738,10 +60738,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -60763,8 +60763,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -60788,8 +60788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60813,8 +60813,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60838,8 +60838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -60863,8 +60863,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -60888,8 +60888,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -60913,8 +60913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60938,8 +60938,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -60963,8 +60963,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 9,
    "note": null,
    "warning": null
   },
@@ -60988,8 +60988,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -61013,10 +61013,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -61038,8 +61038,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -61063,8 +61063,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -61088,8 +61088,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -61113,8 +61113,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -61138,8 +61138,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -61163,8 +61163,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -61188,10 +61188,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -61213,8 +61213,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 1,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -61238,8 +61238,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -61263,8 +61263,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -61288,8 +61288,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -61313,8 +61313,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -61338,8 +61338,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -61363,8 +61363,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 10,
    "note": null,
    "warning": null
   },
@@ -61388,8 +61388,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -61413,10 +61413,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -61438,8 +61438,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -61463,8 +61463,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -61488,8 +61488,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -61513,8 +61513,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -61538,8 +61538,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 16,
    "note": null,
    "warning": null
   },
@@ -61563,8 +61563,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 9,
    "note": null,
    "warning": null
   },
@@ -61588,8 +61588,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -61613,8 +61613,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -61638,10 +61638,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -61663,8 +61663,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -61688,8 +61688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -61713,8 +61713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -61738,8 +61738,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -61763,8 +61763,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -61788,8 +61788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -61813,8 +61813,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -61838,8 +61838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -61863,8 +61863,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -61888,8 +61888,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -61913,8 +61913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -61938,8 +61938,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -61963,8 +61963,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -61988,8 +61988,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -62013,8 +62013,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -62038,10 +62038,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 18,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -62063,8 +62063,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -62088,8 +62088,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -62113,8 +62113,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -62138,8 +62138,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -62163,8 +62163,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -62188,8 +62188,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -62213,8 +62213,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -62238,10 +62238,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -62263,8 +62263,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -62288,8 +62288,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -62313,8 +62313,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -62338,8 +62338,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 10,
    "note": null,
    "warning": null
   },
@@ -62363,10 +62363,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -62388,8 +62388,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -62413,8 +62413,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 11,
    "note": null,
    "warning": null
   },
@@ -62438,8 +62438,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -62463,8 +62463,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -62488,8 +62488,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -62513,8 +62513,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -62538,8 +62538,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -62563,8 +62563,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -62588,10 +62588,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -62613,8 +62613,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -62638,8 +62638,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -62663,8 +62663,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -62688,8 +62688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -62713,8 +62713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -62738,8 +62738,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -62763,10 +62763,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -62788,8 +62788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 9,
    "note": null,
    "warning": null
   },
@@ -62813,8 +62813,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 10,
    "note": null,
    "warning": null
   },
@@ -62838,8 +62838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -62863,8 +62863,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -62888,10 +62888,10 @@
    "priced_from": "team form",
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 24,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -62913,8 +62913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -62938,8 +62938,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -62963,8 +62963,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -62988,8 +62988,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -63013,8 +63013,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -63038,8 +63038,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -63063,8 +63063,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -63088,8 +63088,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 9,
    "note": null,
    "warning": null
   },
@@ -63113,8 +63113,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -63138,8 +63138,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -63163,8 +63163,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -63188,8 +63188,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -63213,8 +63213,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -63238,8 +63238,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -63263,8 +63263,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -63288,8 +63288,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -63313,8 +63313,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -63338,8 +63338,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -63363,8 +63363,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -63388,10 +63388,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -63413,8 +63413,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 9,
    "note": null,
    "warning": null
   },
@@ -63438,8 +63438,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -63463,8 +63463,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 10,
    "note": null,
    "warning": null
   },
@@ -63488,8 +63488,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -63513,10 +63513,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -63538,8 +63538,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -63563,8 +63563,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -63588,8 +63588,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -63613,8 +63613,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -63638,10 +63638,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -63663,10 +63663,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -63688,8 +63688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -63713,8 +63713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -63738,8 +63738,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -63763,8 +63763,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -63788,8 +63788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -63813,8 +63813,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -63838,8 +63838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -63863,8 +63863,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -63888,8 +63888,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -63913,8 +63913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -63938,8 +63938,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -63963,8 +63963,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -63988,8 +63988,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 10,
    "note": null,
    "warning": null
   },
@@ -64013,8 +64013,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -64038,8 +64038,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -64063,8 +64063,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 10,
    "note": null,
    "warning": null
   },
@@ -64088,8 +64088,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -64113,8 +64113,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -64138,8 +64138,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -64163,10 +64163,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -64188,8 +64188,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -64213,8 +64213,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64238,8 +64238,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64263,8 +64263,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -64288,8 +64288,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -64313,8 +64313,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -64338,8 +64338,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64363,8 +64363,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -64388,8 +64388,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64413,8 +64413,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64438,8 +64438,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -64463,8 +64463,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64488,8 +64488,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -64513,8 +64513,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -64538,8 +64538,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -64563,8 +64563,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -64588,8 +64588,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -64613,8 +64613,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -64638,8 +64638,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -64663,8 +64663,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 11,
    "note": null,
    "warning": null
   },
@@ -64688,8 +64688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -64713,8 +64713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -64738,8 +64738,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -64763,10 +64763,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -64788,8 +64788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -64813,8 +64813,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -64838,8 +64838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -64863,8 +64863,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -64888,8 +64888,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64913,8 +64913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -64938,8 +64938,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -64963,10 +64963,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -64988,8 +64988,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65013,8 +65013,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65038,8 +65038,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -65063,8 +65063,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -65088,8 +65088,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -65113,8 +65113,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -65138,8 +65138,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -65163,8 +65163,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -65188,8 +65188,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65213,8 +65213,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -65238,8 +65238,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 3 of his last 4 games cut short",
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -65263,8 +65263,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -65288,8 +65288,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -65313,8 +65313,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -65338,8 +65338,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 10,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -65363,8 +65363,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -65388,8 +65388,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -65413,8 +65413,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -65438,8 +65438,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65463,8 +65463,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65488,8 +65488,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -65513,8 +65513,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65538,8 +65538,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -65563,8 +65563,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -65588,10 +65588,10 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -65613,10 +65613,10 @@
    "priced_from": "short history",
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "15",
@@ -65638,10 +65638,10 @@
    "priced_from": "short history",
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 10,
    "note": "short history",
-   "warning": "Short history: 50% landed on 62% claimed (28 legs)"
+   "warning": "Short history: 47% landed on 62% claimed (30 legs)"
   },
   {
    "week": "15",
@@ -65663,10 +65663,10 @@
    "priced_from": "team form",
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 17,
    "note": "priced from team form",
-   "warning": "Pass attempts: 55% landed on 57% claimed (211 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
   },
   {
    "week": "15",
@@ -65688,8 +65688,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -65713,8 +65713,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -65738,8 +65738,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -65763,8 +65763,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -65788,8 +65788,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -65813,8 +65813,8 @@
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": "role may have shrunk (FIXES 37)",
    "warning": null
   },
@@ -65838,8 +65838,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -65863,8 +65863,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -65888,8 +65888,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 11,
    "note": null,
    "warning": null
   },
@@ -65913,8 +65913,8 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 6,
    "note": null,
    "warning": null
   }
