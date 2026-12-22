@@ -1,150 +1,150 @@
 {
- "generated_at": "2026-12-21 15:02 UTC",
+ "generated_at": "2026-12-22 15:03 UTC",
  "test_seasons": "2024-2026",
  "markets": [
   {
    "market": "Pass attempts",
    "who": "quarterbacks",
-   "games_tested": 1266,
+   "games_tested": 1267,
    "typical_value": 32.6,
-   "model_error": 6.05,
+   "model_error": 6.06,
    "naive_error": 6.34,
    "flat_error": 6.58,
    "ratio": 0.92,
-   "beats_naive_by": 0.287,
+   "beats_naive_by": 0.286,
    "typical_miss": 7.62,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 3258,
+     "cases": 3260,
      "said": 0.0784,
      "happened": 0.0761
     },
     {
      "band": "10%-20%",
-     "cases": 4454,
+     "cases": 4458,
      "said": 0.1462,
-     "happened": 0.1374
+     "happened": 0.1373
     },
     {
      "band": "20%-30%",
-     "cases": 3066,
+     "cases": 3068,
      "said": 0.2493,
-     "happened": 0.2348
+     "happened": 0.2347
     },
     {
      "band": "30%-40%",
-     "cases": 2710,
+     "cases": 2712,
      "said": 0.349,
-     "happened": 0.3328
+     "happened": 0.3326
     },
     {
      "band": "40%-50%",
-     "cases": 2465,
-     "said": 0.445,
-     "happened": 0.4272
+     "cases": 2467,
+     "said": 0.4449,
+     "happened": 0.4268
     },
     {
      "band": "50%-60%",
-     "cases": 2425,
+     "cases": 2427,
      "said": 0.5488,
-     "happened": 0.5229
+     "happened": 0.5225
     },
     {
      "band": "60%-70%",
-     "cases": 2495,
+     "cases": 2497,
      "said": 0.6508,
-     "happened": 0.6281
+     "happened": 0.6276
     },
     {
      "band": "70%-80%",
-     "cases": 2593,
+     "cases": 2595,
      "said": 0.7513,
-     "happened": 0.7408
+     "happened": 0.7403
     },
     {
      "band": "80%-90%",
-     "cases": 4039,
+     "cases": 4042,
      "said": 0.8523,
-     "happened": 0.8458
+     "happened": 0.8454
     },
     {
      "band": "90%-100%",
-     "cases": 1613,
+     "cases": 1615,
      "said": 0.9142,
-     "happened": 0.9182
+     "happened": 0.9183
     }
    ]
   },
   {
    "market": "Carries",
    "who": "running backs",
-   "games_tested": 2685,
-   "typical_value": 11.4,
+   "games_tested": 2687,
+   "typical_value": 11.5,
    "model_error": 3.88,
-   "naive_error": 4.0,
-   "flat_error": 5.37,
+   "naive_error": 4.01,
+   "flat_error": 5.38,
    "ratio": 0.721,
    "beats_naive_by": 0.129,
    "typical_miss": 5.14,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 6226,
+     "cases": 6230,
      "said": 0.0756,
-     "happened": 0.0787
+     "happened": 0.079
     },
     {
      "band": "10%-20%",
-     "cases": 7936,
+     "cases": 7942,
      "said": 0.1459,
-     "happened": 0.1513
+     "happened": 0.1517
     },
     {
      "band": "20%-30%",
-     "cases": 4715,
+     "cases": 4719,
      "said": 0.2491,
-     "happened": 0.2562
+     "happened": 0.2568
     },
     {
      "band": "30%-40%",
-     "cases": 4014,
+     "cases": 4016,
      "said": 0.3474,
-     "happened": 0.357
+     "happened": 0.3573
     },
     {
      "band": "40%-50%",
-     "cases": 3365,
+     "cases": 3368,
      "said": 0.4464,
-     "happened": 0.463
+     "happened": 0.4635
     },
     {
      "band": "50%-60%",
-     "cases": 2791,
+     "cases": 2793,
      "said": 0.5495,
-     "happened": 0.5708
+     "happened": 0.5711
     },
     {
      "band": "60%-70%",
-     "cases": 3175,
+     "cases": 3178,
      "said": 0.6495,
-     "happened": 0.6803
+     "happened": 0.6806
     },
     {
      "band": "70%-80%",
-     "cases": 3538,
+     "cases": 3540,
      "said": 0.7489,
-     "happened": 0.7812
+     "happened": 0.7814
     },
     {
      "band": "80%-90%",
-     "cases": 4889,
+     "cases": 4893,
      "said": 0.8552,
-     "happened": 0.8836
+     "happened": 0.8837
     },
     {
      "band": "90%-100%",
-     "cases": 4996,
+     "cases": 5000,
      "said": 0.9354,
      "happened": 0.9494
     }
@@ -153,81 +153,81 @@
   {
    "market": "Targets",
    "who": "receivers and backs",
-   "games_tested": 8359,
+   "games_tested": 8372,
    "typical_value": 5.0,
    "model_error": 1.82,
    "naive_error": 1.95,
    "flat_error": 2.36,
    "ratio": 0.772,
-   "beats_naive_by": 0.13,
+   "beats_naive_by": 0.131,
    "typical_miss": 2.42,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 5077,
-     "said": 0.0738,
-     "happened": 0.0613
+     "cases": 5325,
+     "said": 0.07,
+     "happened": 0.061
     },
     {
      "band": "10%-20%",
-     "cases": 5027,
-     "said": 0.1455,
-     "happened": 0.1188
+     "cases": 5222,
+     "said": 0.1453,
+     "happened": 0.1365
     },
     {
      "band": "20%-30%",
-     "cases": 3564,
-     "said": 0.2475,
-     "happened": 0.218
+     "cases": 3181,
+     "said": 0.2487,
+     "happened": 0.2329
     },
     {
      "band": "30%-40%",
-     "cases": 2388,
-     "said": 0.3476,
-     "happened": 0.3082
+     "cases": 2389,
+     "said": 0.3465,
+     "happened": 0.3261
     },
     {
      "band": "40%-50%",
-     "cases": 2106,
-     "said": 0.4493,
-     "happened": 0.4316
+     "cases": 2047,
+     "said": 0.4481,
+     "happened": 0.4338
     },
     {
      "band": "50%-60%",
-     "cases": 2125,
-     "said": 0.5526,
-     "happened": 0.5035
+     "cases": 1920,
+     "said": 0.5533,
+     "happened": 0.5349
     },
     {
      "band": "60%-70%",
-     "cases": 2356,
-     "said": 0.6495,
-     "happened": 0.6426
+     "cases": 2212,
+     "said": 0.6491,
+     "happened": 0.6325
     },
     {
      "band": "70%-80%",
-     "cases": 2632,
-     "said": 0.753,
-     "happened": 0.742
+     "cases": 2652,
+     "said": 0.7521,
+     "happened": 0.7334
     },
     {
      "band": "80%-90%",
-     "cases": 3634,
-     "said": 0.8551,
-     "happened": 0.8476
+     "cases": 3945,
+     "said": 0.8548,
+     "happened": 0.851
     },
     {
      "band": "90%-100%",
-     "cases": 7085,
-     "said": 0.9494,
-     "happened": 0.945
+     "cases": 7104,
+     "said": 0.9482,
+     "happened": 0.9444
     }
    ]
   },
   {
    "market": "Receptions",
    "who": "receivers and backs",
-   "games_tested": 8359,
+   "games_tested": 8372,
    "typical_value": 3.4,
    "model_error": 1.48,
    "naive_error": 1.54,
@@ -238,63 +238,63 @@
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4070,
-     "said": 0.0726,
-     "happened": 0.057
+     "cases": 4579,
+     "said": 0.0683,
+     "happened": 0.0675
     },
     {
      "band": "10%-20%",
-     "cases": 4295,
-     "said": 0.1434,
-     "happened": 0.1276
+     "cases": 4044,
+     "said": 0.1446,
+     "happened": 0.1454
     },
     {
      "band": "20%-30%",
-     "cases": 2588,
-     "said": 0.2445,
-     "happened": 0.2276
+     "cases": 2547,
+     "said": 0.2473,
+     "happened": 0.2352
     },
     {
      "band": "30%-40%",
-     "cases": 2180,
-     "said": 0.3476,
-     "happened": 0.3367
+     "cases": 2060,
+     "said": 0.3506,
+     "happened": 0.366
     },
     {
      "band": "40%-50%",
-     "cases": 1760,
-     "said": 0.4492,
-     "happened": 0.4437
+     "cases": 1791,
+     "said": 0.4486,
+     "happened": 0.4484
     },
     {
      "band": "50%-60%",
-     "cases": 1915,
-     "said": 0.5489,
-     "happened": 0.5582
+     "cases": 1627,
+     "said": 0.548,
+     "happened": 0.5691
     },
     {
      "band": "60%-70%",
-     "cases": 1702,
-     "said": 0.6512,
-     "happened": 0.6757
+     "cases": 1841,
+     "said": 0.6511,
+     "happened": 0.6703
     },
     {
      "band": "70%-80%",
-     "cases": 2431,
-     "said": 0.7543,
-     "happened": 0.7688
+     "cases": 2236,
+     "said": 0.7518,
+     "happened": 0.7643
     },
     {
      "band": "80%-90%",
-     "cases": 2669,
-     "said": 0.8532,
-     "happened": 0.8779
+     "cases": 3086,
+     "said": 0.8514,
+     "happened": 0.8752
     },
     {
      "band": "90%-100%",
-     "cases": 4390,
-     "said": 0.9433,
-     "happened": 0.9497
+     "cases": 4189,
+     "said": 0.9389,
+     "happened": 0.9492
     }
    ]
   }
@@ -37910,25 +37910,25 @@
   "resolves": false
  },
  "counts": {
-  "quiet_receiver_games": 13182,
-  "quiet_back_games": 2081
+  "quiet_receiver_games": 13189,
+  "quiet_back_games": 2082
  },
  "steadiness": {
   "receiver_share": {
    "correlation": 0.725,
-   "games": 15236
+   "games": 15258
   },
   "back_share": {
    "correlation": 0.759,
-   "games": 3895
+   "games": 3901
   },
   "qb_attempts": {
    "correlation": 0.229,
-   "games": 1266
+   "games": 1267
   }
  },
  "run_tendency": {
-  "team_games": 4868,
+  "team_games": 4870,
   "correlation": 0.279,
   "typical_miss": 0.082
  },
@@ -37947,10 +37947,10 @@
   "untold": {
    "off_report": -0.6,
    "on_report": -0.22,
-   "gap": 0.38
+   "gap": 0.39
   },
-  "games_on_report": 1788,
-  "games_off_report": 6571
+  "games_on_report": 1792,
+  "games_off_report": 6580
  },
  "sides": {
   "higher": {
@@ -38234,12 +38234,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 8359,
+    "games": 8372,
     "miss": 1.82,
     "lean": -0.5
    },
    "board": {
-    "games": 6666,
+    "games": 6677,
     "miss": 2.11,
     "lean": 0.11
    },
@@ -38250,12 +38250,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 8359,
+    "games": 8372,
     "miss": 1.48,
     "lean": -0.44
    },
    "board": {
-    "games": 6666,
+    "games": 6677,
     "miss": 1.66,
     "lean": -0.07
    },
@@ -38266,14 +38266,14 @@
    "floor_of": "carries",
    "shown_at": 5.0,
    "exam": {
-    "games": 2685,
+    "games": 2687,
     "miss": 3.88,
-    "lean": -0.13
+    "lean": -0.14
    },
    "board": {
-    "games": 2554,
-    "miss": 4.1,
-    "lean": 0.15
+    "games": 2556,
+    "miss": 4.11,
+    "lean": 0.14
    },
    "under_floor": 0.038
   },
