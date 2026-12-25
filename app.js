@@ -186,6 +186,18 @@ function doubtTitle(doubt) {
     + " actually came in. So this number is worth less than it looks.";
 }
 
+/* The share of the gap between the model's number and the line that a
+   market's price counts, where the market has a weight of its own; null
+   where it shares the common one. Read from the standing measures
+   (export_results.line_weight_by_market), so it moves when the price does. */
+function ownShare(market) {
+  const all = (DATA.results || {}).line_weight_by_market;
+  const row = all && all.markets && all.markets[market];
+  const own = row ? num(row.shipped) : null;
+  if (own == null || own === num(all.shipped)) return null;
+  return Math.round(own * 100) + "%";
+}
+
 /* Why a back's row can say Lower while the model's number sits above the
    line. There are two reasons and they are not the same thing, and the
    board used to draw them identically — so a reader could only guess, and
@@ -206,6 +218,7 @@ function doubtTitle(doubt) {
    play chance is what moved him; below it he would not, whatever his play
    chance says. Returns null where there is nothing to explain. */
 function sideReason(leg) {
+  const share = ownShare(leg.market);
   const clears = num(leg.clears_if_he_plays);
   const model = num(leg.model);
   const line = num(leg.underdog_line);
@@ -221,6 +234,19 @@ function sideReason(leg) {
       + " to play at all, and a back who does not play clears nothing. "
       + "That is what puts this on Lower.";
   }
+  /* A market priced at a weight of its own is pulled so far toward the
+     line that the pull is often the whole reason: at 35% a receptions
+     number a catch above its line can still read Lower, and "the typical
+     game comes in under it" alone would blame the wrong thing. FIXES 1a. */
+  if (share) {
+    return head + "The price counts only " + share + " of the gap between "
+      + "them, because on past lines the line was the better guide. And "
+      + model + " is an average and the bet settles on one game: big games "
+      + "pull it up further than quiet ones pull it down, so the typical "
+      + "game comes in under it. Together that makes it over " + line
+      + " only " + pct(clears) + " of the time"
+      + (leg.market === "carries" ? ", counting only games played." : ".");
+  }
   /* Only a back's leg carries a play chance. A receiver's or a
      quarterback's has none, so it gets the same reason without the clause
      about playing -- it used to say "the play chance deepens it" on rows
@@ -229,7 +255,9 @@ function sideReason(leg) {
      number (median miss -0.39 targets against a mean of -0.08) and so does
      the typical quarterback game (-0.72 against -0.28). FIXES item 3a. */
   if (plays == null && leg.market !== "carries") {
-    const backtested = leg.market === "targets" || leg.market === "receptions";
+    /* Not receptions: on the sportsbooks' lines of 2023 and 2024 rows like
+       these claimed 54% and landed 50% (line_weight_history.py page). */
+    const backtested = leg.market === "targets";
     return head + "Because " + model + " is an average and the bet settles "
       + "on one game. He goes over " + line + " only " + pct(clears)
       + " of the time. Big games pull the average up further than quiet ones "

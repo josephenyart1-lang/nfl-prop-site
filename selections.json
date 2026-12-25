@@ -1020,7 +1020,7 @@
    "gameday": "2026-12-24",
    "kickoff": "20:15",
    "game": "HOU at PHI",
-   "played": false
+   "played": true
   },
   {
    "week": 16,
@@ -1136,6 +1136,20 @@
   },
   {
    "week": 17,
+   "gameday": "2027-01-02",
+   "kickoff": "16:30",
+   "game": "WAS at JAX",
+   "played": false
+  },
+  {
+   "week": 17,
+   "gameday": "2027-01-02",
+   "kickoff": "20:00",
+   "game": "KC at LAC",
+   "played": false
+  },
+  {
+   "week": 17,
    "gameday": "2027-01-03",
    "kickoff": "13:00",
    "game": "BUF at MIA",
@@ -1145,21 +1159,7 @@
    "week": 17,
    "gameday": "2027-01-03",
    "kickoff": "13:00",
-   "game": "DEN at NE",
-   "played": false
-  },
-  {
-   "week": 17,
-   "gameday": "2027-01-03",
-   "kickoff": "13:00",
    "game": "IND at CLE",
-   "played": false
-  },
-  {
-   "week": 17,
-   "gameday": "2027-01-03",
-   "kickoff": "13:00",
-   "game": "KC at LAC",
    "played": false
   },
   {
@@ -1207,13 +1207,6 @@
   {
    "week": 17,
    "gameday": "2027-01-03",
-   "kickoff": "13:00",
-   "game": "WAS at JAX",
-   "played": false
-  },
-  {
-   "week": 17,
-   "gameday": "2027-01-03",
    "kickoff": "16:05",
    "game": "LV at ARI",
    "played": false
@@ -1228,8 +1221,15 @@
   {
    "week": 17,
    "gameday": "2027-01-03",
-   "kickoff": "20:20",
+   "kickoff": "16:25",
    "game": "PHI at SF",
+   "played": false
+  },
+  {
+   "week": 17,
+   "gameday": "2027-01-03",
+   "kickoff": "20:20",
+   "game": "DEN at NE",
    "played": false
   },
   {
@@ -1390,8 +1390,8 @@
   "TEN": "#4495D2",
   "WAS": "#da5656"
  },
- "generated_at": "2026-12-24 16:28 UTC",
- "as_of": "2026-12-24 16:28",
+ "generated_at": "2026-12-25 08:30 UTC",
+ "as_of": "2026-12-25 08:30",
  "selections": [
   {
    "week": "6",
@@ -1441,7 +1441,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "6",
@@ -1541,7 +1541,7 @@
    "status": "right",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "6",
@@ -1691,7 +1691,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -1866,7 +1866,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -2391,7 +2391,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -2716,7 +2716,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -2841,7 +2841,7 @@
    "status": "wrong",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -3441,7 +3441,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -3641,7 +3641,7 @@
    "status": "wrong",
    "actual": 48,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -4441,7 +4441,7 @@
    "status": "wrong",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -4491,7 +4491,7 @@
    "status": "wrong",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -4866,7 +4866,7 @@
    "status": "right",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -5166,7 +5166,7 @@
    "status": "right",
    "actual": 24,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -5616,7 +5616,7 @@
    "status": "right",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -5691,7 +5691,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -6191,7 +6191,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -6341,7 +6341,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -6616,7 +6616,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -6816,7 +6816,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -6891,7 +6891,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -7666,7 +7666,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -8366,7 +8366,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -8516,7 +8516,7 @@
    "status": "right",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -8866,7 +8866,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -8916,7 +8916,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -9466,7 +9466,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "7",
@@ -9941,7 +9941,7 @@
    "status": "wrong",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -10241,7 +10241,7 @@
    "status": "wrong",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -10666,7 +10666,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -10791,7 +10791,7 @@
    "status": "right",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -11191,7 +11191,7 @@
    "status": "right",
    "actual": 3,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -11691,7 +11691,7 @@
    "status": "right",
    "actual": 24,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -11941,7 +11941,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -12091,7 +12091,7 @@
    "status": "right",
    "actual": 1,
    "note": "Graded right on 2026-11-05, on Joe's call; voided 2026-11-02 as \"Underdog voids a player injured before halftime\". Underdog rescues only a Higher pick and grades a Lower one on final stats (help centre, What happens if my player gets injured?, 14 Sep 2026). Hurt on the 10:04 Q1 incompletion, threw 1; Huntley and Fagnano finished. FIXES item 16.",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -12316,7 +12316,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -12491,7 +12491,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -13166,7 +13166,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -13516,7 +13516,7 @@
    "status": "wrong",
    "actual": 14,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -13591,7 +13591,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -13766,7 +13766,7 @@
    "status": "right",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -13966,7 +13966,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -14216,7 +14216,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -14741,7 +14741,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -14866,7 +14866,7 @@
    "status": "wrong",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -15316,7 +15316,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -15516,7 +15516,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -15741,7 +15741,7 @@
    "status": "right",
    "actual": 20,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -15941,7 +15941,7 @@
    "status": "wrong",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -16291,7 +16291,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -16666,7 +16666,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -16941,7 +16941,7 @@
    "status": "right",
    "actual": 48,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -17266,7 +17266,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -17666,7 +17666,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "8",
@@ -18116,7 +18116,7 @@
    "status": "wrong",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -18316,7 +18316,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -18916,7 +18916,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -18991,7 +18991,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -19741,7 +19741,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -19816,7 +19816,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -19841,7 +19841,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -20291,7 +20291,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -20316,7 +20316,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -21166,7 +21166,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -21266,7 +21266,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -21466,7 +21466,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -21491,7 +21491,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -21766,7 +21766,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -21841,7 +21841,7 @@
    "status": "right",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -22541,7 +22541,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -22641,7 +22641,7 @@
    "status": "right",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -22966,7 +22966,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -23241,7 +23241,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -23491,7 +23491,7 @@
    "status": "right",
    "actual": 19,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -23516,7 +23516,7 @@
    "status": "wrong",
    "actual": 34,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -23791,7 +23791,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -23966,7 +23966,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -24141,7 +24141,7 @@
    "status": "right",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -24291,7 +24291,7 @@
    "status": "right",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -25066,7 +25066,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "9",
@@ -25591,7 +25591,7 @@
    "status": "wrong",
    "actual": 36,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -25616,7 +25616,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -26216,7 +26216,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -26241,7 +26241,7 @@
    "status": "wrong",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -26516,7 +26516,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -26991,7 +26991,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -27016,7 +27016,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -27141,7 +27141,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -27716,7 +27716,7 @@
    "status": "right",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -27991,7 +27991,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -28316,7 +28316,7 @@
    "status": "wrong",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -28341,7 +28341,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -28666,7 +28666,7 @@
    "status": "wrong",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -28766,7 +28766,7 @@
    "status": "wrong",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -29141,7 +29141,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -29216,7 +29216,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -29491,7 +29491,7 @@
    "status": "right",
    "actual": 4,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -29766,7 +29766,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -29941,7 +29941,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -30316,7 +30316,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -30866,7 +30866,7 @@
    "status": "void",
    "actual": null,
    "note": "not his game: his MIN at GB card matched a stale LV row (FIXES 39)",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -31041,7 +31041,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -31166,7 +31166,7 @@
    "status": "wrong",
    "actual": 51,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -31391,7 +31391,7 @@
    "status": "wrong",
    "actual": 49,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -31466,7 +31466,7 @@
    "status": "right",
    "actual": 18,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "10",
@@ -31691,7 +31691,7 @@
    "status": "wrong",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -31766,7 +31766,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -32191,7 +32191,7 @@
    "status": "void",
    "actual": null,
    "note": "did not play: inactive with a back injury (Cardinals site; nflverse roster INA; no snaps) (recorded: priced from team form)",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -32266,7 +32266,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -32491,7 +32491,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -32666,7 +32666,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -33291,7 +33291,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -33541,7 +33541,7 @@
    "status": "right",
    "actual": 47,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -33591,7 +33591,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -33741,7 +33741,7 @@
    "status": "right",
    "actual": 37,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -34191,7 +34191,7 @@
    "status": "wrong",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -34316,7 +34316,7 @@
    "status": "right",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -34441,7 +34441,7 @@
    "status": "right",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -34666,7 +34666,7 @@
    "status": "right",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -34791,7 +34791,7 @@
    "status": "wrong",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -35266,7 +35266,7 @@
    "status": "right",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -35341,7 +35341,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -35366,7 +35366,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -35416,7 +35416,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -35616,7 +35616,7 @@
    "status": "right",
    "actual": 21,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -35841,7 +35841,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -36216,7 +36216,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -36366,7 +36366,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -36491,7 +36491,7 @@
    "status": "right",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -37091,7 +37091,7 @@
    "status": "right",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -37116,7 +37116,7 @@
    "status": "right",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "11",
@@ -37441,7 +37441,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -37616,7 +37616,7 @@
    "status": "wrong",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -37791,7 +37791,7 @@
    "status": "right",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -38066,7 +38066,7 @@
    "status": "right",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -38366,7 +38366,7 @@
    "status": "wrong",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -38541,7 +38541,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -38816,7 +38816,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -39066,7 +39066,7 @@
    "status": "right",
    "actual": 31,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -39191,7 +39191,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -39641,7 +39641,7 @@
    "status": "wrong",
    "actual": 15,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -40091,7 +40091,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -40166,7 +40166,7 @@
    "status": "right",
    "actual": 21,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -40241,7 +40241,7 @@
    "status": "wrong",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -40366,7 +40366,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -40966,7 +40966,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -41041,7 +41041,7 @@
    "status": "wrong",
    "actual": 15,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -41741,7 +41741,7 @@
    "status": "wrong",
    "actual": 22,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -42041,7 +42041,7 @@
    "status": "wrong",
    "actual": 19,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -42191,7 +42191,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -42216,7 +42216,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -42366,7 +42366,7 @@
    "status": "right",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -42841,7 +42841,7 @@
    "status": "right",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -42991,7 +42991,7 @@
    "status": "wrong",
    "actual": 40,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -43166,7 +43166,7 @@
    "status": "void",
    "actual": null,
    "note": "did not play on 2026-11-29: no offense, defense or special-teams snaps in the snap counts; voided on Joe's word 2026-12-02",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -43616,7 +43616,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -43791,7 +43791,7 @@
    "status": "right",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -44166,7 +44166,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -44341,7 +44341,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -44541,7 +44541,7 @@
    "status": "wrong",
    "actual": 46,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -44566,7 +44566,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "12",
@@ -45466,7 +45466,7 @@
    "status": "wrong",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -45491,7 +45491,7 @@
    "status": "right",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -45966,7 +45966,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -46166,7 +46166,7 @@
    "status": "wrong",
    "actual": 25,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -46216,7 +46216,7 @@
    "status": "wrong",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -46491,7 +46491,7 @@
    "status": "right",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -47016,7 +47016,7 @@
    "status": "right",
    "actual": 46,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -47116,7 +47116,7 @@
    "status": "wrong",
    "actual": 21,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -47466,7 +47466,7 @@
    "status": "wrong",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -47541,7 +47541,7 @@
    "status": "void",
    "actual": null,
    "note": "Rescue: Higher pick on a quarterback with no second-half play (1 attempt, last named Q1 12:38, play-by-play). Underdog refunds it. Voided 2026-12-06 on Joe's call; FIXES item 16.",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -47791,7 +47791,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -48116,7 +48116,7 @@
    "status": "wrong",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -48416,7 +48416,7 @@
    "status": "right",
    "actual": 29,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -48766,7 +48766,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -49091,7 +49091,7 @@
    "status": "right",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -49116,7 +49116,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -49391,7 +49391,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -49591,7 +49591,7 @@
    "status": "right",
    "actual": 27,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -49991,7 +49991,7 @@
    "status": "right",
    "actual": 25,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -50291,7 +50291,7 @@
    "status": "right",
    "actual": 28,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -50516,7 +50516,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -50716,7 +50716,7 @@
    "status": "wrong",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -50966,7 +50966,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -51216,7 +51216,7 @@
    "status": "void",
    "actual": 4,
    "note": "Rescue: Higher pick on a quarterback with no second-half play (injured Q1 14:00, returned Q1 06:00, last named Q1 00:45, play-by-play; graded wrong before departures.py stopped counting a first-half return note as playing on). Underdog refunds it. Voided 2026-12-06 on Joe's call; FIXES item 16.",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -51566,7 +51566,7 @@
    "status": "right",
    "actual": 24,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -51841,7 +51841,7 @@
    "status": "right",
    "actual": 14,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "13",
@@ -52141,7 +52141,7 @@
    "status": "right",
    "actual": 38,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -52391,7 +52391,7 @@
    "status": "wrong",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -52416,7 +52416,7 @@
    "status": "right",
    "actual": 41,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -52841,7 +52841,7 @@
    "status": "right",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -53041,7 +53041,7 @@
    "status": "wrong",
    "actual": 35,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -53066,7 +53066,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -53416,7 +53416,7 @@
    "status": "wrong",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -53816,7 +53816,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -53991,7 +53991,7 @@
    "status": "right",
    "actual": 39,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -54341,7 +54341,7 @@
    "status": "wrong",
    "actual": 50,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -54491,7 +54491,7 @@
    "status": "right",
    "actual": 17,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -54866,7 +54866,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -54991,7 +54991,7 @@
    "status": "wrong",
    "actual": 18,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -55441,7 +55441,7 @@
    "status": "wrong",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -55591,7 +55591,7 @@
    "status": "wrong",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -55866,7 +55866,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -56166,7 +56166,7 @@
    "status": "right",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -56391,7 +56391,7 @@
    "status": "right",
    "actual": 33,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -56466,7 +56466,7 @@
    "status": "right",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -56716,7 +56716,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -57391,7 +57391,7 @@
    "status": "right",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -57616,7 +57616,7 @@
    "status": "right",
    "actual": 18,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -57641,7 +57641,7 @@
    "status": "wrong",
    "actual": 47,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -57891,7 +57891,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -58216,7 +58216,7 @@
    "status": "wrong",
    "actual": 40,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -58541,7 +58541,7 @@
    "status": "wrong",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -59016,7 +59016,7 @@
    "status": "wrong",
    "actual": 30,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "14",
@@ -59166,7 +59166,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -59191,7 +59191,7 @@
    "status": "right",
    "actual": 33,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -59441,7 +59441,7 @@
    "status": "right",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -59638,9 +59638,9 @@
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
+   "status": "void",
    "actual": null,
-   "note": null,
+   "note": "did not play on 2026-12-17: inactive, Questionable with a back (nflverse week-15 roster INA), no snap row (LAC week-15 snap counts have landed, 45 rows); Underdog voids the pick. Voided 2026-12-24 on Joe's word",
    "warning": null
   },
   {
@@ -59666,7 +59666,7 @@
    "status": "right",
    "actual": 36,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -59866,7 +59866,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -60316,7 +60316,7 @@
    "status": "right",
    "actual": 24,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -60416,7 +60416,7 @@
    "status": "right",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -60491,7 +60491,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -60741,7 +60741,7 @@
    "status": "wrong",
    "actual": 22,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -61016,7 +61016,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -61191,7 +61191,7 @@
    "status": "wrong",
    "actual": 43,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -61416,7 +61416,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -61641,7 +61641,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -62041,7 +62041,7 @@
    "status": "right",
    "actual": 18,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -62241,7 +62241,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -62366,7 +62366,7 @@
    "status": "right",
    "actual": 25,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -62591,7 +62591,7 @@
    "status": "wrong",
    "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -62766,7 +62766,7 @@
    "status": "wrong",
    "actual": 42,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -62891,7 +62891,7 @@
    "status": "wrong",
    "actual": 24,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -63391,7 +63391,7 @@
    "status": "right",
    "actual": 26,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -63516,7 +63516,7 @@
    "status": "wrong",
    "actual": 44,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -63641,7 +63641,7 @@
    "status": "wrong",
    "actual": 32,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -63666,7 +63666,7 @@
    "status": "wrong",
    "actual": 37,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -64166,7 +64166,7 @@
    "status": "wrong",
    "actual": 45,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -64766,7 +64766,7 @@
    "status": "right",
    "actual": 31,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -64966,7 +64966,7 @@
    "status": "wrong",
    "actual": 34,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -65591,7 +65591,7 @@
    "status": "wrong",
    "actual": 23,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -65666,7 +65666,7 @@
    "status": "right",
    "actual": 17,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "15",
@@ -65933,15 +65933,15 @@
    "injury": null,
    "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.503,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
-   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "side_note": null,
+   "status": "wrong",
+   "actual": 28,
    "note": null,
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "16",
@@ -65956,15 +65956,15 @@
    "our_probability": 0.617,
    "last_played": null,
    "injury": null,
-   "depth": "TE1",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.383,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 1,
    "note": null,
    "warning": null
   },
@@ -65981,15 +65981,15 @@
    "our_probability": 0.58,
    "last_played": null,
    "injury": null,
-   "depth": "TE1",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.42,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -66005,16 +66005,16 @@
    "our_side": "Higher",
    "our_probability": 0.503,
    "last_played": null,
-   "injury": "Full Practice",
-   "depth": "WR1",
+   "injury": null,
+   "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.503,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
-   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
-   "status": "open",
-   "actual": null,
+   "side_note": null,
+   "status": "wrong",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -66030,16 +66030,16 @@
    "our_side": "Lower",
    "our_probability": 0.565,
    "last_played": null,
-   "injury": "Full Practice",
-   "depth": "WR1",
+   "injury": null,
+   "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.435,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -66055,16 +66055,16 @@
    "our_side": "Lower",
    "our_probability": 0.594,
    "last_played": null,
-   "injury": "Limited Practice",
-   "depth": "TE2",
+   "injury": null,
+   "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.406,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 0,
    "note": null,
    "warning": null
   },
@@ -66081,15 +66081,15 @@
    "our_probability": 0.518,
    "last_played": null,
    "injury": null,
-   "depth": "WR2",
+   "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.482,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 4,
    "note": null,
    "warning": null
   },
@@ -66106,15 +66106,15 @@
    "our_probability": 0.606,
    "last_played": null,
    "injury": null,
-   "depth": "WR2",
+   "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.394,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 7,
    "note": null,
    "warning": null
   },
@@ -66131,15 +66131,15 @@
    "our_probability": 0.607,
    "last_played": null,
    "injury": null,
-   "depth": "WR3",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.393,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -66156,15 +66156,15 @@
    "our_probability": 0.653,
    "last_played": null,
    "injury": null,
-   "depth": "WR3",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.347,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 8,
    "note": null,
    "warning": null
   },
@@ -66181,15 +66181,15 @@
    "our_probability": 0.614,
    "last_played": null,
    "injury": null,
-   "depth": "WR1",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.386,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -66206,15 +66206,15 @@
    "our_probability": 0.694,
    "last_played": null,
    "injury": null,
-   "depth": "WR1",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.306,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 5,
    "note": null,
    "warning": null
   },
@@ -66230,10 +66230,10 @@
    "our_side": "Lower",
    "our_probability": 0.5,
    "last_played": null,
-   "injury": "Questionable, limited practice",
-   "depth": "WR4",
+   "injury": null,
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.5,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
@@ -66255,10 +66255,10 @@
    "our_side": "Lower",
    "our_probability": 0.607,
    "last_played": null,
-   "injury": "Questionable, limited practice",
-   "depth": "WR4",
+   "injury": null,
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.393,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
@@ -66283,15 +66283,15 @@
    "injury": null,
    "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.417,
+   "clears_if_he_plays": null,
    "plays": null,
-   "priced_from": "team form",
+   "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 26,
    "note": "priced from team form",
-   "warning": "Pass attempts: 53% landed on 56% claimed (236 legs)"
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
   },
   {
    "week": "16",
@@ -66306,15 +66306,15 @@
    "our_probability": 0.655,
    "last_played": null,
    "injury": null,
-   "depth": "RB1",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.345,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -66331,15 +66331,15 @@
    "our_probability": 0.609,
    "last_played": null,
    "injury": null,
-   "depth": "RB1",
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.391,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 2,
    "note": null,
    "warning": null
   },
@@ -66355,16 +66355,16 @@
    "our_side": "Lower",
    "our_probability": 0.638,
    "last_played": null,
-   "injury": "Full Practice",
-   "depth": "WR2",
+   "injury": null,
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.362,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "right",
+   "actual": 3,
    "note": null,
    "warning": null
   },
@@ -66380,16 +66380,16 @@
    "our_side": "Lower",
    "our_probability": 0.598,
    "last_played": null,
-   "injury": "Full Practice",
-   "depth": "WR2",
+   "injury": null,
+   "depth": null,
    "team": "HOU",
-   "clears_if_he_plays": 0.402,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
    "side_note": null,
-   "status": "open",
-   "actual": null,
+   "status": "wrong",
+   "actual": 6,
    "note": null,
    "warning": null
   },
@@ -66406,9 +66406,509 @@
    "our_probability": 0.843,
    "last_played": null,
    "injury": null,
-   "depth": "TE5",
+   "depth": null,
    "team": "PHI",
-   "clears_if_he_plays": 0.843,
+   "clears_if_he_plays": null,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": "role may have shrunk (FIXES 37)",
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Bo Nix",
+   "position": "QB",
+   "market": "pass_attempts",
+   "model": 35.9,
+   "underdog_line": 34.5,
+   "our_side": "Higher",
+   "our_probability": 0.513,
+   "last_played": null,
+   "injury": null,
+   "depth": null,
+   "team": "DEN",
+   "clears_if_he_plays": 0.513,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Courtland Sutton",
+   "position": "WR",
+   "market": "receptions",
+   "model": 2.2,
+   "underdog_line": 2.5,
+   "our_side": "Lower",
+   "our_probability": 0.619,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "DEN",
+   "clears_if_he_plays": 0.381,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Courtland Sutton",
+   "position": "WR",
+   "market": "targets",
+   "model": 3.9,
+   "underdog_line": 3.5,
+   "our_side": "Lower",
+   "our_probability": 0.539,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "DEN",
+   "clears_if_he_plays": 0.461,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "DJ Moore",
+   "position": "WR",
+   "market": "receptions",
+   "model": 4.7,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.557,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR1",
+   "team": "BUF",
+   "clears_if_he_plays": 0.443,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "DJ Moore",
+   "position": "WR",
+   "market": "targets",
+   "model": 7.3,
+   "underdog_line": 6.5,
+   "our_side": "Lower",
+   "our_probability": 0.507,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR1",
+   "team": "BUF",
+   "clears_if_he_plays": 0.493,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Dalton Kincaid",
+   "position": "TE",
+   "market": "targets",
+   "model": 4.9,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.541,
+   "last_played": null,
+   "injury": null,
+   "depth": "TE1",
+   "team": "BUF",
+   "clears_if_he_plays": 0.459,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Dalton Kincaid",
+   "position": "TE",
+   "market": "receptions",
+   "model": 3.0,
+   "underdog_line": 3.5,
+   "our_side": "Lower",
+   "our_probability": 0.638,
+   "last_played": null,
+   "injury": null,
+   "depth": "TE1",
+   "team": "BUF",
+   "clears_if_he_plays": 0.362,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Dawson Knox",
+   "position": "TE",
+   "market": "receptions",
+   "model": 1.6,
+   "underdog_line": 1.5,
+   "our_side": "Lower",
+   "our_probability": 0.564,
+   "last_played": null,
+   "injury": null,
+   "depth": "TE2",
+   "team": "BUF",
+   "clears_if_he_plays": 0.436,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Evan Engram",
+   "position": "TE",
+   "market": "receptions",
+   "model": 2.2,
+   "underdog_line": 1.5,
+   "our_side": "Higher",
+   "our_probability": 0.523,
+   "last_played": null,
+   "injury": null,
+   "depth": "TE1",
+   "team": "DEN",
+   "clears_if_he_plays": 0.523,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Jaylen Waddle",
+   "position": "WR",
+   "market": "targets",
+   "model": 6.1,
+   "underdog_line": 5.5,
+   "our_side": "Lower",
+   "our_probability": 0.524,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "DEN",
+   "clears_if_he_plays": 0.476,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Jaylen Waddle",
+   "position": "WR",
+   "market": "receptions",
+   "model": 3.7,
+   "underdog_line": 3.5,
+   "our_side": "Lower",
+   "our_probability": 0.556,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "DEN",
+   "clears_if_he_plays": 0.444,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Jonah Coleman",
+   "position": "RB",
+   "market": "receptions",
+   "model": 3.1,
+   "underdog_line": 1.5,
+   "our_side": "Higher",
+   "our_probability": 0.637,
+   "last_played": null,
+   "injury": null,
+   "depth": "RB1",
+   "team": "DEN",
+   "clears_if_he_plays": 0.637,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Josh Allen",
+   "position": "QB",
+   "market": "pass_attempts",
+   "model": 32.8,
+   "underdog_line": 29.5,
+   "our_side": "Higher",
+   "our_probability": 0.583,
+   "last_played": null,
+   "injury": null,
+   "depth": null,
+   "team": "BUF",
+   "clears_if_he_plays": 0.583,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Keon Coleman",
+   "position": "WR",
+   "market": "receptions",
+   "model": 2.4,
+   "underdog_line": 1.5,
+   "our_side": "Higher",
+   "our_probability": 0.553,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "BUF",
+   "clears_if_he_plays": 0.553,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Khalil Shakir",
+   "position": "WR",
+   "market": "receptions",
+   "model": 4.3,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.603,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "BUF",
+   "clears_if_he_plays": 0.397,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Khalil Shakir",
+   "position": "WR",
+   "market": "targets",
+   "model": 6.3,
+   "underdog_line": 6.5,
+   "our_side": "Lower",
+   "our_probability": 0.597,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "BUF",
+   "clears_if_he_plays": 0.403,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Pat Bryant",
+   "position": "WR",
+   "market": "receptions",
+   "model": 3.8,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.655,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR1",
+   "team": "DEN",
+   "clears_if_he_plays": 0.345,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "Pat Bryant",
+   "position": "WR",
+   "market": "targets",
+   "model": 5.8,
+   "underdog_line": 7.5,
+   "our_side": "Lower",
+   "our_probability": 0.72,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR1",
+   "team": "DEN",
+   "clears_if_he_plays": 0.28,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "RJ Harvey",
+   "position": "RB",
+   "market": "targets",
+   "model": 5.4,
+   "underdog_line": 5.5,
+   "our_side": "Lower",
+   "our_probability": 0.59,
+   "last_played": null,
+   "injury": null,
+   "depth": "RB2",
+   "team": "DEN",
+   "clears_if_he_plays": 0.41,
+   "plays": null,
+   "priced_from": null,
+   "caution": "role may have shrunk: 2 of his last 4 games cut short",
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": "role may have shrunk (FIXES 37)",
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "BUF at DEN",
+   "player": "RJ Harvey",
+   "position": "RB",
+   "market": "receptions",
+   "model": 4.4,
+   "underdog_line": 3.5,
+   "our_side": "Higher",
+   "our_probability": 0.534,
+   "last_played": null,
+   "injury": null,
+   "depth": "RB2",
+   "team": "DEN",
+   "clears_if_he_plays": 0.534,
    "plays": null,
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
@@ -66416,6 +66916,456 @@
    "status": "open",
    "actual": null,
    "note": "role may have shrunk (FIXES 37)",
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Caleb Williams",
+   "position": "QB",
+   "market": "pass_attempts",
+   "model": 34.2,
+   "underdog_line": 33.5,
+   "our_side": "Lower",
+   "our_probability": 0.514,
+   "last_played": null,
+   "injury": null,
+   "depth": null,
+   "team": "CHI",
+   "clears_if_he_plays": 0.486,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Christian Watson",
+   "position": "WR",
+   "market": "targets",
+   "model": 8.2,
+   "underdog_line": 8.5,
+   "our_side": "Lower",
+   "our_probability": 0.604,
+   "last_played": null,
+   "injury": "Limited Practice",
+   "depth": "WR1",
+   "team": "GB",
+   "clears_if_he_plays": 0.396,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Christian Watson",
+   "position": "WR",
+   "market": "receptions",
+   "model": 4.9,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.533,
+   "last_played": null,
+   "injury": "Limited Practice",
+   "depth": "WR1",
+   "team": "GB",
+   "clears_if_he_plays": 0.467,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "D'Andre Swift",
+   "position": "RB",
+   "market": "targets",
+   "model": 3.6,
+   "underdog_line": 3.5,
+   "our_side": "Lower",
+   "our_probability": 0.572,
+   "last_played": null,
+   "injury": null,
+   "depth": "RB1",
+   "team": "CHI",
+   "clears_if_he_plays": 0.428,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "D'Andre Swift",
+   "position": "RB",
+   "market": "receptions",
+   "model": 2.8,
+   "underdog_line": 2.5,
+   "our_side": "Lower",
+   "our_probability": 0.54,
+   "last_played": null,
+   "injury": null,
+   "depth": "RB1",
+   "team": "CHI",
+   "clears_if_he_plays": 0.46,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Jordan Love",
+   "position": "QB",
+   "market": "pass_attempts",
+   "model": 35.3,
+   "underdog_line": 37.5,
+   "our_side": "Lower",
+   "our_probability": 0.615,
+   "last_played": null,
+   "injury": null,
+   "depth": null,
+   "team": "GB",
+   "clears_if_he_plays": 0.385,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": "Pass attempts: 53% landed on 56% claimed (238 legs)"
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Josh Jacobs",
+   "position": "RB",
+   "market": "targets",
+   "model": 3.5,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.672,
+   "last_played": null,
+   "injury": "Limited Practice",
+   "depth": "RB1",
+   "team": "GB",
+   "clears_if_he_plays": 0.328,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Josh Jacobs",
+   "position": "RB",
+   "market": "receptions",
+   "model": 2.6,
+   "underdog_line": 2.5,
+   "our_side": "Lower",
+   "our_probability": 0.566,
+   "last_played": null,
+   "injury": "Limited Practice",
+   "depth": "RB1",
+   "team": "GB",
+   "clears_if_he_plays": 0.434,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Kalif Raymond",
+   "position": "WR",
+   "market": "targets",
+   "model": 4.9,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.541,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "CHI",
+   "clears_if_he_plays": 0.459,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Kalif Raymond",
+   "position": "WR",
+   "market": "receptions",
+   "model": 2.4,
+   "underdog_line": 2.5,
+   "our_side": "Lower",
+   "our_probability": 0.593,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "CHI",
+   "clears_if_he_plays": 0.407,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Luther Burden III",
+   "position": "WR",
+   "market": "receptions",
+   "model": 4.5,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.58,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "CHI",
+   "clears_if_he_plays": 0.42,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Luther Burden III",
+   "position": "WR",
+   "market": "targets",
+   "model": 6.1,
+   "underdog_line": 7.5,
+   "our_side": "Lower",
+   "our_probability": 0.694,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "CHI",
+   "clears_if_he_plays": 0.306,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Matthew Golden",
+   "position": "WR",
+   "market": "receptions",
+   "model": 5.1,
+   "underdog_line": 5.5,
+   "our_side": "Lower",
+   "our_probability": 0.622,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "GB",
+   "clears_if_he_plays": 0.378,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Matthew Golden",
+   "position": "WR",
+   "market": "targets",
+   "model": 8.1,
+   "underdog_line": 9.5,
+   "our_side": "Lower",
+   "our_probability": 0.687,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR2",
+   "team": "GB",
+   "clears_if_he_plays": 0.313,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Rome Odunze",
+   "position": "WR",
+   "market": "receptions",
+   "model": 3.9,
+   "underdog_line": 3.5,
+   "our_side": "Lower",
+   "our_probability": 0.531,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR1",
+   "team": "CHI",
+   "clears_if_he_plays": 0.469,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Rome Odunze",
+   "position": "WR",
+   "market": "targets",
+   "model": 6.5,
+   "underdog_line": 6.5,
+   "our_side": "Lower",
+   "our_probability": 0.582,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR1",
+   "team": "CHI",
+   "clears_if_he_plays": 0.418,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Savion Williams",
+   "position": "WR",
+   "market": "targets",
+   "model": 3.7,
+   "underdog_line": 4.5,
+   "our_side": "Lower",
+   "our_probability": 0.653,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "GB",
+   "clears_if_he_plays": 0.347,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
+   "warning": null
+  },
+  {
+   "week": "16",
+   "gameday": "2026-12-25",
+   "game": "GB at CHI",
+   "player": "Savion Williams",
+   "position": "WR",
+   "market": "receptions",
+   "model": 2.4,
+   "underdog_line": 2.5,
+   "our_side": "Lower",
+   "our_probability": 0.593,
+   "last_played": null,
+   "injury": null,
+   "depth": "WR3",
+   "team": "GB",
+   "clears_if_he_plays": 0.407,
+   "plays": null,
+   "priced_from": null,
+   "caution": null,
+   "side_note": null,
+   "status": "open",
+   "actual": null,
+   "note": null,
    "warning": null
   }
  ],
