@@ -1390,8 +1390,8 @@
   "TEN": "#4495D2",
   "WAS": "#da5656"
  },
- "generated_at": "2026-12-25 18:07 UTC",
- "as_of": "2026-12-25 18:07",
+ "generated_at": "2026-12-25 18:22 UTC",
+ "as_of": "2026-12-25 18:22",
  "selections": [
   {
    "week": "6",
@@ -66908,11 +66908,11 @@
    "injury": null,
    "depth": "RB2",
    "team": "DEN",
-   "clears_if_he_plays": 0.534,
+   "clears_if_he_plays": 0.409,
    "plays": null,
    "priced_from": null,
    "caution": "role may have shrunk: 2 of his last 4 games cut short",
-   "side_note": "Highers since Nov 6: 49% landed on 57% claimed",
+   "side_note": null,
    "status": "open",
    "actual": null,
    "note": "role may have shrunk (FIXES 37)",
