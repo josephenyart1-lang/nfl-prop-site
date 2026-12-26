@@ -1,85 +1,85 @@
 {
- "generated_at": "2026-12-25 08:30 UTC",
+ "generated_at": "2026-12-26 16:05 UTC",
  "test_seasons": "2024-2026",
  "markets": [
   {
    "market": "Pass attempts",
    "who": "quarterbacks",
-   "games_tested": 1268,
+   "games_tested": 1274,
    "typical_value": 32.6,
    "model_error": 6.06,
    "naive_error": 6.35,
    "flat_error": 6.58,
    "ratio": 0.92,
-   "beats_naive_by": 0.289,
+   "beats_naive_by": 0.293,
    "typical_miss": 7.62,
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 3263,
+     "cases": 3278,
      "said": 0.0784,
      "happened": 0.076
     },
     {
      "band": "10%-20%",
-     "cases": 4461,
+     "cases": 4482,
      "said": 0.1462,
-     "happened": 0.1372
+     "happened": 0.1379
     },
     {
      "band": "20%-30%",
-     "cases": 3071,
-     "said": 0.2493,
-     "happened": 0.2345
+     "cases": 3085,
+     "said": 0.2492,
+     "happened": 0.236
     },
     {
      "band": "30%-40%",
-     "cases": 2714,
-     "said": 0.349,
-     "happened": 0.3324
+     "cases": 2727,
+     "said": 0.3489,
+     "happened": 0.3333
     },
     {
      "band": "40%-50%",
-     "cases": 2469,
+     "cases": 2481,
      "said": 0.4449,
-     "happened": 0.4265
+     "happened": 0.4277
     },
     {
      "band": "50%-60%",
-     "cases": 2429,
+     "cases": 2441,
      "said": 0.5488,
-     "happened": 0.522
+     "happened": 0.5227
     },
     {
      "band": "60%-70%",
-     "cases": 2499,
+     "cases": 2510,
      "said": 0.6508,
      "happened": 0.6271
     },
     {
      "band": "70%-80%",
-     "cases": 2597,
+     "cases": 2609,
      "said": 0.7513,
-     "happened": 0.7401
+     "happened": 0.7397
     },
     {
      "band": "80%-90%",
-     "cases": 4045,
+     "cases": 4064,
      "said": 0.8523,
-     "happened": 0.8455
+     "happened": 0.8462
     },
     {
      "band": "90%-100%",
-     "cases": 1616,
-     "said": 0.9142,
-     "happened": 0.9183
+     "cases": 1625,
+     "said": 0.9143,
+     "happened": 0.9188
     }
    ]
   },
   {
    "market": "Carries",
    "who": "running backs",
-   "games_tested": 2691,
+   "games_tested": 2700,
    "typical_value": 11.5,
    "model_error": 3.88,
    "naive_error": 4.01,
@@ -90,70 +90,70 @@
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 6241,
+     "cases": 6260,
      "said": 0.0756,
-     "happened": 0.0788
+     "happened": 0.0789
     },
     {
      "band": "10%-20%",
-     "cases": 7954,
-     "said": 0.146,
+     "cases": 7981,
+     "said": 0.1459,
      "happened": 0.1519
     },
     {
      "band": "20%-30%",
-     "cases": 4726,
+     "cases": 4743,
      "said": 0.2491,
-     "happened": 0.2573
+     "happened": 0.2572
     },
     {
      "band": "30%-40%",
-     "cases": 4021,
+     "cases": 4036,
      "said": 0.3474,
-     "happened": 0.3579
+     "happened": 0.3578
     },
     {
      "band": "40%-50%",
-     "cases": 3372,
+     "cases": 3381,
      "said": 0.4464,
-     "happened": 0.4641
+     "happened": 0.4644
     },
     {
      "band": "50%-60%",
-     "cases": 2797,
+     "cases": 2807,
      "said": 0.5494,
-     "happened": 0.5717
+     "happened": 0.5718
     },
     {
      "band": "60%-70%",
-     "cases": 3183,
+     "cases": 3194,
      "said": 0.6495,
-     "happened": 0.6811
+     "happened": 0.6819
     },
     {
      "band": "70%-80%",
-     "cases": 3547,
+     "cases": 3557,
      "said": 0.7489,
      "happened": 0.7818
     },
     {
      "band": "80%-90%",
-     "cases": 4900,
+     "cases": 4917,
      "said": 0.8552,
-     "happened": 0.8839
+     "happened": 0.8841
     },
     {
      "band": "90%-100%",
-     "cases": 5006,
+     "cases": 5024,
      "said": 0.9354,
-     "happened": 0.9495
+     "happened": 0.9492
     }
    ]
   },
   {
    "market": "Targets",
    "who": "receivers and backs",
-   "games_tested": 8382,
+   "games_tested": 8419,
    "typical_value": 5.0,
    "model_error": 1.82,
    "naive_error": 1.95,
@@ -164,70 +164,70 @@
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4927,
-     "said": 0.0743,
-     "happened": 0.0599
+     "cases": 5208,
+     "said": 0.0737,
+     "happened": 0.0597
     },
     {
      "band": "10%-20%",
-     "cases": 5340,
-     "said": 0.144,
-     "happened": 0.1215
+     "cases": 5195,
+     "said": 0.1478,
+     "happened": 0.1205
     },
     {
      "band": "20%-30%",
-     "cases": 3338,
-     "said": 0.247,
-     "happened": 0.2157
+     "cases": 3567,
+     "said": 0.2483,
+     "happened": 0.2175
     },
     {
      "band": "30%-40%",
-     "cases": 2545,
-     "said": 0.3472,
-     "happened": 0.3065
+     "cases": 2539,
+     "said": 0.3503,
+     "happened": 0.3171
     },
     {
      "band": "40%-50%",
-     "cases": 2166,
-     "said": 0.449,
-     "happened": 0.4358
+     "cases": 2023,
+     "said": 0.4482,
+     "happened": 0.4365
     },
     {
      "band": "50%-60%",
-     "cases": 1975,
-     "said": 0.553,
-     "happened": 0.5195
+     "cases": 2125,
+     "said": 0.555,
+     "happened": 0.5299
     },
     {
      "band": "60%-70%",
-     "cases": 2141,
-     "said": 0.6489,
-     "happened": 0.645
+     "cases": 2127,
+     "said": 0.6493,
+     "happened": 0.654
     },
     {
      "band": "70%-80%",
-     "cases": 2488,
-     "said": 0.7515,
-     "happened": 0.7279
+     "cases": 2592,
+     "said": 0.7556,
+     "happened": 0.7361
     },
     {
      "band": "80%-90%",
-     "cases": 3705,
-     "said": 0.8531,
-     "happened": 0.8383
+     "cases": 3904,
+     "said": 0.8564,
+     "happened": 0.8604
     },
     {
      "band": "90%-100%",
-     "cases": 7365,
-     "said": 0.9508,
-     "happened": 0.9405
+     "cases": 6711,
+     "said": 0.9498,
+     "happened": 0.9504
     }
    ]
   },
   {
    "market": "Receptions",
    "who": "receivers and backs",
-   "games_tested": 8382,
+   "games_tested": 8419,
    "typical_value": 3.4,
    "model_error": 1.48,
    "naive_error": 1.54,
@@ -238,75 +238,75 @@
    "calibration": [
     {
      "band": "0%-10%",
-     "cases": 4085,
-     "said": 0.072,
-     "happened": 0.0595
+     "cases": 4342,
+     "said": 0.0716,
+     "happened": 0.0624
     },
     {
      "band": "10%-20%",
-     "cases": 4237,
-     "said": 0.1442,
-     "happened": 0.1256
+     "cases": 4053,
+     "said": 0.1448,
+     "happened": 0.1303
     },
     {
      "band": "20%-30%",
-     "cases": 2788,
-     "said": 0.2442,
-     "happened": 0.2292
+     "cases": 2738,
+     "said": 0.246,
+     "happened": 0.229
     },
     {
      "band": "30%-40%",
-     "cases": 2161,
-     "said": 0.3487,
-     "happened": 0.3517
+     "cases": 2075,
+     "said": 0.3476,
+     "happened": 0.3267
     },
     {
      "band": "40%-50%",
-     "cases": 1848,
-     "said": 0.4498,
-     "happened": 0.4589
+     "cases": 1818,
+     "said": 0.4478,
+     "happened": 0.4444
     },
     {
      "band": "50%-60%",
-     "cases": 1650,
-     "said": 0.5491,
-     "happened": 0.5648
+     "cases": 1635,
+     "said": 0.551,
+     "happened": 0.5505
     },
     {
      "band": "60%-70%",
-     "cases": 1684,
-     "said": 0.6526,
-     "happened": 0.6609
+     "cases": 1869,
+     "said": 0.6495,
+     "happened": 0.6619
     },
     {
      "band": "70%-80%",
-     "cases": 2361,
-     "said": 0.755,
-     "happened": 0.7607
+     "cases": 2330,
+     "said": 0.7545,
+     "happened": 0.77
     },
     {
      "band": "80%-90%",
-     "cases": 2828,
-     "said": 0.8514,
-     "happened": 0.8699
+     "cases": 2956,
+     "said": 0.8525,
+     "happened": 0.8789
     },
     {
      "band": "90%-100%",
-     "cases": 4356,
-     "said": 0.9435,
-     "happened": 0.9424
+     "cases": 4176,
+     "said": 0.9404,
+     "happened": 0.948
     }
    ]
   }
  ],
  "prop_record": {
-  "recorded": 2631,
+  "recorded": 2865,
   "voided": 85,
-  "settled": 2505,
-  "right": 1343,
-  "wrong": 1162,
+  "settled": 2561,
+  "right": 1376,
+  "wrong": 1185,
   "pushed": 0,
-  "expected_right": 1486.6,
+  "expected_right": 1520.2,
   "markets": [
    "carries",
    "pass_attempts",
@@ -1893,17 +1893,53 @@
     "game": "HOU at PHI",
     "recorded": 20,
     "voided": 0,
-    "settled": 17,
+    "settled": 18,
     "right": 10,
-    "wrong": 7,
+    "wrong": 8,
     "pushed": 0,
-    "expected_right": 10.1
+    "expected_right": 11.0
    },
    {
     "week": "16",
     "gameday": "2026-12-25",
     "game": "BUF at DEN",
     "recorded": 20,
+    "voided": 0,
+    "settled": 20,
+    "right": 8,
+    "wrong": 12,
+    "pushed": 0,
+    "expected_right": 11.6
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "recorded": 18,
+    "voided": 0,
+    "settled": 18,
+    "right": 16,
+    "wrong": 2,
+    "pushed": 0,
+    "expected_right": 10.7
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "recorded": 17,
+    "voided": 0,
+    "settled": 17,
+    "right": 9,
+    "wrong": 8,
+    "pushed": 0,
+    "expected_right": 10.5
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-26",
+    "game": "CIN at IND",
+    "recorded": 17,
     "voided": 0,
     "settled": 0,
     "right": 0,
@@ -1913,9 +1949,129 @@
    },
    {
     "week": "16",
-    "gameday": "2026-12-25",
-    "game": "GB at CHI",
+    "gameday": "2026-12-26",
+    "game": "WAS at MIN",
+    "recorded": 16,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "ARI at NO",
+    "recorded": 17,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "CAR at PIT",
+    "recorded": 19,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "CLE at BAL",
+    "recorded": 21,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "JAX at DAL",
+    "recorded": 21,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "LAC at MIA",
+    "recorded": 16,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "NE at NYJ",
+    "recorded": 25,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "SF at KC",
     "recorded": 18,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "TB at ATL",
+    "recorded": 13,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-27",
+    "game": "TEN at LV",
+    "recorded": 22,
+    "voided": 0,
+    "settled": 0,
+    "right": 0,
+    "wrong": 0,
+    "pushed": 0,
+    "expected_right": null
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-28",
+    "game": "NYG at DET",
+    "recorded": 12,
     "voided": 0,
     "settled": 0,
     "right": 0,
@@ -38184,40 +38340,824 @@
     "status": "wrong",
     "actual": 6,
     "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-24",
+    "game": "HOU at PHI",
+    "player": "Zach Ertz",
+    "market": "receptions",
+    "underdog_line": 0.5,
+    "our_side": "Higher",
+    "our_probability": 0.843,
+    "model": 3.7,
+    "status": "wrong",
+    "actual": 0,
+    "note": "role may have shrunk (FIXES 37)"
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Bo Nix",
+    "market": "pass_attempts",
+    "underdog_line": 34.5,
+    "our_side": "Higher",
+    "our_probability": 0.513,
+    "model": 35.9,
+    "status": "right",
+    "actual": 46,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Courtland Sutton",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.619,
+    "model": 2.2,
+    "status": "right",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Courtland Sutton",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.539,
+    "model": 3.9,
+    "status": "wrong",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "DJ Moore",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.557,
+    "model": 4.7,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "DJ Moore",
+    "market": "targets",
+    "underdog_line": 6.5,
+    "our_side": "Lower",
+    "our_probability": 0.507,
+    "model": 7.3,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Dalton Kincaid",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.541,
+    "model": 4.9,
+    "status": "wrong",
+    "actual": 8,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Dalton Kincaid",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.638,
+    "model": 3.0,
+    "status": "wrong",
+    "actual": 7,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Dawson Knox",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Lower",
+    "our_probability": 0.564,
+    "model": 1.6,
+    "status": "right",
+    "actual": 0,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Evan Engram",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.523,
+    "model": 2.2,
+    "status": "wrong",
+    "actual": 0,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Jaylen Waddle",
+    "market": "targets",
+    "underdog_line": 5.5,
+    "our_side": "Lower",
+    "our_probability": 0.524,
+    "model": 6.1,
+    "status": "wrong",
+    "actual": 8,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Jaylen Waddle",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.556,
+    "model": 3.7,
+    "status": "wrong",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Jonah Coleman",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.637,
+    "model": 3.1,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Josh Allen",
+    "market": "pass_attempts",
+    "underdog_line": 29.5,
+    "our_side": "Higher",
+    "our_probability": 0.583,
+    "model": 32.8,
+    "status": "right",
+    "actual": 39,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Keon Coleman",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Higher",
+    "our_probability": 0.553,
+    "model": 2.4,
+    "status": "wrong",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Khalil Shakir",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.603,
+    "model": 4.3,
+    "status": "wrong",
+    "actual": 7,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Khalil Shakir",
+    "market": "targets",
+    "underdog_line": 6.5,
+    "our_side": "Lower",
+    "our_probability": 0.597,
+    "model": 6.3,
+    "status": "wrong",
+    "actual": 10,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Pat Bryant",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.655,
+    "model": 3.8,
+    "status": "wrong",
+    "actual": 10,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "Pat Bryant",
+    "market": "targets",
+    "underdog_line": 7.5,
+    "our_side": "Lower",
+    "our_probability": 0.72,
+    "model": 5.8,
+    "status": "wrong",
+    "actual": 11,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "RJ Harvey",
+    "market": "targets",
+    "underdog_line": 5.5,
+    "our_side": "Lower",
+    "our_probability": 0.59,
+    "model": 5.4,
+    "status": "wrong",
+    "actual": 6,
+    "note": "role may have shrunk (FIXES 37)"
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "BUF at DEN",
+    "player": "RJ Harvey",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Higher",
+    "our_probability": 0.534,
+    "model": 4.4,
+    "status": "right",
+    "actual": 5,
+    "note": "role may have shrunk (FIXES 37)"
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Caleb Williams",
+    "market": "pass_attempts",
+    "underdog_line": 33.5,
+    "our_side": "Lower",
+    "our_probability": 0.514,
+    "model": 34.2,
+    "status": "right",
+    "actual": 28,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Christian Watson",
+    "market": "targets",
+    "underdog_line": 8.5,
+    "our_side": "Lower",
+    "our_probability": 0.604,
+    "model": 8.2,
+    "status": "right",
+    "actual": 8,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Christian Watson",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.533,
+    "model": 4.9,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "D'Andre Swift",
+    "market": "targets",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.572,
+    "model": 3.6,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "D'Andre Swift",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.54,
+    "model": 2.8,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Jordan Love",
+    "market": "pass_attempts",
+    "underdog_line": 37.5,
+    "our_side": "Lower",
+    "our_probability": 0.615,
+    "model": 35.3,
+    "status": "right",
+    "actual": 37,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Josh Jacobs",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.672,
+    "model": 3.5,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Josh Jacobs",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.566,
+    "model": 2.6,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Kalif Raymond",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.541,
+    "model": 4.9,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Kalif Raymond",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.593,
+    "model": 2.4,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Luther Burden III",
+    "market": "receptions",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.58,
+    "model": 4.5,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Luther Burden III",
+    "market": "targets",
+    "underdog_line": 7.5,
+    "our_side": "Lower",
+    "our_probability": 0.694,
+    "model": 6.1,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Matthew Golden",
+    "market": "receptions",
+    "underdog_line": 5.5,
+    "our_side": "Lower",
+    "our_probability": 0.622,
+    "model": 5.1,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Matthew Golden",
+    "market": "targets",
+    "underdog_line": 9.5,
+    "our_side": "Lower",
+    "our_probability": 0.687,
+    "model": 8.1,
+    "status": "right",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Rome Odunze",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.531,
+    "model": 3.9,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Rome Odunze",
+    "market": "targets",
+    "underdog_line": 6.5,
+    "our_side": "Lower",
+    "our_probability": 0.582,
+    "model": 6.5,
+    "status": "right",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Savion Williams",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.653,
+    "model": 3.7,
+    "status": "wrong",
+    "actual": 8,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "GB at CHI",
+    "player": "Savion Williams",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.593,
+    "model": 2.4,
+    "status": "wrong",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "AJ Barner",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.59,
+    "model": 4.4,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "AJ Barner",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.566,
+    "model": 2.6,
+    "status": "wrong",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Colby Parkinson",
+    "market": "targets",
+    "underdog_line": 6.5,
+    "our_side": "Lower",
+    "our_probability": 0.663,
+    "model": 5.5,
+    "status": "right",
+    "actual": 5,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Colby Parkinson",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.592,
+    "model": 3.4,
+    "status": "wrong",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Cooper Kupp",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.566,
+    "model": 2.6,
+    "status": "right",
+    "actual": 1,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Cooper Kupp",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.672,
+    "model": 3.5,
+    "status": "right",
+    "actual": 3,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Jaxon Smith-Njigba",
+    "market": "receptions",
+    "underdog_line": 7.5,
+    "our_side": "Lower",
+    "our_probability": 0.7,
+    "model": 6.2,
+    "status": "wrong",
+    "actual": 9,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Jaxon Smith-Njigba",
+    "market": "targets",
+    "underdog_line": 11.5,
+    "our_side": "Lower",
+    "our_probability": 0.759,
+    "model": 8.9,
+    "status": "right",
+    "actual": 11,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Konata Mumpfield",
+    "market": "receptions",
+    "underdog_line": 3.5,
+    "our_side": "Lower",
+    "our_probability": 0.649,
+    "model": 2.9,
+    "status": "wrong",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Konata Mumpfield",
+    "market": "targets",
+    "underdog_line": 6.5,
+    "our_side": "Lower",
+    "our_probability": 0.699,
+    "model": 5.1,
+    "status": "wrong",
+    "actual": 12,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Kyren Williams",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.593,
+    "model": 2.4,
+    "status": "wrong",
+    "actual": 6,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Kyren Williams",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.692,
+    "model": 3.3,
+    "status": "wrong",
+    "actual": 9,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Matthew Stafford",
+    "market": "pass_attempts",
+    "underdog_line": 30.5,
+    "our_side": "Higher",
+    "our_probability": 0.51,
+    "model": 31.8,
+    "status": "right",
+    "actual": 41,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Rashid Shaheed",
+    "market": "receptions",
+    "underdog_line": 1.5,
+    "our_side": "Lower",
+    "our_probability": 0.536,
+    "model": 1.8,
+    "status": "wrong",
+    "actual": 2,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Sam Darnold",
+    "market": "pass_attempts",
+    "underdog_line": 29.5,
+    "our_side": "Lower",
+    "our_probability": 0.549,
+    "model": 29.3,
+    "status": "right",
+    "actual": 23,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Tyler Higbee",
+    "market": "targets",
+    "underdog_line": 4.5,
+    "our_side": "Lower",
+    "our_probability": 0.598,
+    "model": 4.3,
+    "status": "right",
+    "actual": 4,
+    "note": ""
+   },
+   {
+    "week": "16",
+    "gameday": "2026-12-25",
+    "game": "LA at SEA",
+    "player": "Tyler Higbee",
+    "market": "receptions",
+    "underdog_line": 2.5,
+    "our_side": "Lower",
+    "our_probability": 0.607,
+    "model": 2.3,
+    "status": "right",
+    "actual": 2,
+    "note": ""
    }
   ]
  },
  "loud": {
   "gap": 2.0,
-  "loud_settled": 209,
-  "loud_right": 123,
-  "quiet_settled": 2296,
-  "quiet_right": 1220,
-  "loud_higher": 133,
-  "quiet_higher": 763,
+  "loud_settled": 213,
+  "loud_right": 126,
+  "quiet_settled": 2348,
+  "quiet_right": 1250,
+  "loud_higher": 135,
+  "quiet_higher": 769,
   "resolves": false
  },
  "counts": {
-  "quiet_receiver_games": 13190,
-  "quiet_back_games": 2082
+  "quiet_receiver_games": 13214,
+  "quiet_back_games": 2086
  },
  "steadiness": {
   "receiver_share": {
    "correlation": 0.725,
-   "games": 15272
+   "games": 15341
   },
   "back_share": {
    "correlation": 0.759,
-   "games": 3905
+   "games": 3922
   },
   "qb_attempts": {
    "correlation": 0.228,
-   "games": 1268
+   "games": 1274
   }
  },
  "run_tendency": {
-  "team_games": 4872,
-  "correlation": 0.279,
+  "team_games": 4878,
+  "correlation": 0.278,
   "typical_miss": 0.082
  },
  "book": {
@@ -38229,7 +39169,7 @@
  "injury": {
   "told": {
    "off_report": -0.58,
-   "on_report": -0.32,
+   "on_report": -0.31,
    "gap": 0.26
   },
   "untold": {
@@ -38237,32 +39177,32 @@
    "on_report": -0.21,
    "gap": 0.39
   },
-  "games_on_report": 1795,
-  "games_off_report": 6587
+  "games_on_report": 1799,
+  "games_off_report": 6620
  },
  "sides": {
   "higher": {
-   "settled": 896,
+   "settled": 904,
    "claimed": 0.594,
-   "landed": 0.497,
+   "landed": 0.498,
    "sd": -6.0
   },
   "lower": {
-   "settled": 1609,
+   "settled": 1657,
    "claimed": 0.593,
-   "landed": 0.558,
+   "landed": 0.559,
    "sd": -2.9
   }
  },
  "line_weight": {
-  "settled": 2505,
+  "settled": 2561,
   "shipped": 0.7,
   "apart": {},
-  "fitted": 0.355,
-  "low": 0.189,
-  "high": 0.527,
-  "fold_low": 0.32,
-  "fold_high": 0.378,
+  "fitted": 0.36,
+  "low": 0.196,
+  "high": 0.524,
+  "fold_low": 0.327,
+  "fold_high": 0.383,
   "shipped_inside": false
  },
  "record_by_price": {
@@ -38301,36 +39241,36 @@
    }
   },
   "after": {
-   "settled": 564,
-   "games": 32,
+   "settled": 620,
+   "games": 35,
    "weeks": [
     13,
     14,
     15,
     16
    ],
-   "landed": 0.493,
-   "claimed": 0.582,
-   "always_lower": 0.472,
+   "landed": 0.502,
+   "claimed": 0.584,
+   "always_lower": 0.479,
    "brier": 0.2594,
    "sides": {
     "higher": {
-     "settled": 110,
-     "claimed": 0.555,
-     "landed": 0.555,
-     "sd": -0.0
+     "settled": 118,
+     "claimed": 0.557,
+     "landed": 0.559,
+     "sd": 0.1
     },
     "lower": {
-     "settled": 454,
-     "claimed": 0.588,
-     "landed": 0.478,
-     "sd": -4.8
+     "settled": 502,
+     "claimed": 0.59,
+     "landed": 0.488,
+     "sd": -4.7
     }
    }
   },
   "all": {
-   "settled": 2505,
-   "games": 132,
+   "settled": 2561,
+   "games": 135,
    "weeks": [
     6,
     7,
@@ -38344,21 +39284,21 @@
     15,
     16
    ],
-   "landed": 0.536,
-   "claimed": 0.593,
+   "landed": 0.537,
+   "claimed": 0.594,
    "always_lower": 0.539,
-   "brier": 0.2506,
+   "brier": 0.2508,
    "sides": {
     "higher": {
-     "settled": 896,
+     "settled": 904,
      "claimed": 0.594,
-     "landed": 0.497,
+     "landed": 0.498,
      "sd": -6.0
     },
     "lower": {
-     "settled": 1609,
+     "settled": 1657,
      "claimed": 0.593,
-     "landed": 0.558,
+     "landed": 0.559,
      "sd": -2.9
     }
    }
@@ -38370,7 +39310,7 @@
   "markets": {
    "carries": {
     "shipped": 0.7,
-    "share": 0.268,
+    "share": 0.264,
     "all": {
      "settled": 126,
      "games": 44,
@@ -38385,59 +39325,59 @@
     "shipped": 0.7,
     "share": 0.331,
     "all": {
-     "settled": 238,
-     "games": 131,
-     "fitted": 0.379,
-     "low": -0.04,
-     "high": 0.762,
+     "settled": 244,
+     "games": 134,
+     "fitted": 0.42,
+     "low": 0.007,
+     "high": 0.803,
      "shipped_inside": true
     },
     "since": {
-     "settled": 57,
-     "games": 31,
-     "fitted": 0.228,
-     "low": -0.706,
-     "high": 1.056,
+     "settled": 63,
+     "games": 34,
+     "fitted": 0.474,
+     "low": -0.432,
+     "high": 1.317,
      "shipped_inside": true
     }
    },
    "receptions": {
     "shipped": 0.7,
-    "share": 0.167,
+    "share": 0.169,
     "all": {
-     "settled": 1158,
-     "games": 131,
-     "fitted": 0.464,
-     "low": 0.315,
-     "high": 0.615,
+     "settled": 1186,
+     "games": 134,
+     "fitted": 0.436,
+     "low": 0.284,
+     "high": 0.584,
      "shipped_inside": false
     },
     "since": {
-     "settled": 278,
-     "games": 32,
-     "fitted": 0.609,
-     "low": 0.257,
-     "high": 0.952,
+     "settled": 306,
+     "games": 35,
+     "fitted": 0.466,
+     "low": 0.122,
+     "high": 0.812,
      "shipped_inside": true
     }
    },
    "targets": {
     "shipped": 0.7,
-    "share": 0.234,
+    "share": 0.236,
     "all": {
-     "settled": 983,
-     "games": 130,
-     "fitted": 0.508,
-     "low": 0.292,
-     "high": 0.719,
-     "shipped_inside": true
+     "settled": 1005,
+     "games": 133,
+     "fitted": 0.488,
+     "low": 0.275,
+     "high": 0.698,
+     "shipped_inside": false
     },
     "since": {
-     "settled": 229,
-     "games": 31,
-     "fitted": 0.358,
-     "low": -0.14,
-     "high": 0.906,
+     "settled": 251,
+     "games": 34,
+     "fitted": 0.262,
+     "low": -0.19,
+     "high": 0.781,
      "shipped_inside": true
     }
    }
@@ -38452,19 +39392,19 @@
     "over": 0.476
    },
    "pass_attempts": {
-    "settled": 238,
-    "line_miss": 6.42,
+    "settled": 244,
+    "line_miss": 6.45,
     "model_miss": 6.56,
-    "over": 0.45
+    "over": 0.451
    },
    "receptions": {
-    "settled": 1158,
+    "settled": 1186,
     "line_miss": 1.57,
     "model_miss": 1.59,
-    "over": 0.494
+    "over": 0.493
    },
    "targets": {
-    "settled": 983,
+    "settled": 1005,
     "line_miss": 2.12,
     "model_miss": 2.11,
     "over": 0.424
@@ -38523,8 +39463,8 @@
    },
    {
     "week": 16,
-    "settled": 7,
-    "over": 0.429
+    "settled": 29,
+    "over": 0.414
    }
   ]
  },
@@ -38534,12 +39474,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 8382,
+    "games": 8419,
     "miss": 1.82,
     "lean": -0.5
    },
    "board": {
-    "games": 6686,
+    "games": 6713,
     "miss": 2.11,
     "lean": 0.11
    },
@@ -38550,12 +39490,12 @@
    "floor_of": "targets",
    "shown_at": 3.0,
    "exam": {
-    "games": 8382,
+    "games": 8419,
     "miss": 1.48,
     "lean": -0.44
    },
    "board": {
-    "games": 6686,
+    "games": 6713,
     "miss": 1.66,
     "lean": -0.07
    },
@@ -38566,12 +39506,12 @@
    "floor_of": "carries",
    "shown_at": 5.0,
    "exam": {
-    "games": 2691,
+    "games": 2700,
     "miss": 3.88,
-    "lean": -0.14
+    "lean": -0.15
    },
    "board": {
-    "games": 2560,
+    "games": 2570,
     "miss": 4.1,
     "lean": 0.13
    },
