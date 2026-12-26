@@ -1390,8 +1390,8 @@
   "TEN": "#4495D2",
   "WAS": "#da5656"
  },
- "generated_at": "2026-12-26 19:51 UTC",
- "as_of": "2026-12-26 19:51",
+ "generated_at": "2026-12-26 20:20 UTC",
+ "as_of": "2026-12-26 20:20",
  "selections": [
   {
    "week": "6",
@@ -67858,7 +67858,7 @@
    "injury": null,
    "depth": null,
    "team": "IND",
-   "clears_if_he_plays": 0.401,
+   "clears_if_he_plays": 0.432,
    "plays": null,
    "priced_from": null,
    "caution": null,
@@ -67880,10 +67880,10 @@
    "our_side": "Lower",
    "our_probability": 0.518,
    "last_played": null,
-   "injury": "Questionable, full practice",
-   "depth": "RB1",
+   "injury": null,
+   "depth": null,
    "team": "CIN",
-   "clears_if_he_plays": 0.482,
+   "clears_if_he_plays": null,
    "plays": null,
    "priced_from": null,
    "caution": null,
