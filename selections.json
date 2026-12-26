@@ -1390,8 +1390,8 @@
   "TEN": "#4495D2",
   "WAS": "#da5656"
  },
- "generated_at": "2026-12-26 16:06 UTC",
- "as_of": "2026-12-26 16:05",
+ "generated_at": "2026-12-26 19:51 UTC",
+ "as_of": "2026-12-26 19:51",
  "selections": [
   {
    "week": "6",
@@ -67983,7 +67983,7 @@
    "injury": null,
    "depth": null,
    "team": "CIN",
-   "clears_if_he_plays": 0.525,
+   "clears_if_he_plays": 0.562,
    "plays": null,
    "priced_from": null,
    "caution": null,
