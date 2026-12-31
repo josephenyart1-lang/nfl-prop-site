@@ -718,16 +718,17 @@ function drawWeek(root, games) {
             "than usual in. After a demotion that is the role he no longer has.";
           lines.appendChild(warn);
         }
-        /* Every Higher leg, until FIXES 1a's forward read after week 16:
-           since the price change of 6 November, Higher legs have landed
-           about 49% against about 57% claimed, in every market, while
-           Lower legs land what they claim. Said, not priced in. */
+        /* A Higher on a team the betting lines expect to score under 20
+           points. In weeks 13 to 16 such Highers landed 45% on 57% claimed,
+           while the other Highers landed what they claimed. Said, not
+           priced in. low_total.py, FIXES 1a, Joe, 31 December. */
         if (l.side_note) {
           const mark = document.createElement("div");
           mark.className = "caution";
           mark.textContent = l.side_note;
-          mark.title = "Higher legs have landed under their claim since 6 November. " +
-            "Three possible reasons are under test until 28 December; the price is unchanged.";
+          mark.title = "The betting lines expect this team to score under 20 points. In weeks 13 to 16, " +
+            "44 of 97 Highers on such teams landed, while other Highers landed what they claimed. " +
+            "The price is unchanged.";
           lines.appendChild(mark);
         }
         /* Pass attempts stay on the board, and receivers with fewer than six
