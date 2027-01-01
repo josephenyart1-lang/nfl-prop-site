@@ -5,6 +5,15 @@ const PRETTY = {
 };
 let DATA = null;
 let filter = { week: null, game: null };  /* set once the data loads */
+
+/* The schedule numbers the playoffs on from the regular season, so the
+   Super Bowl is week 22. The data keeps the numbers and the page says the
+   names. week_names.py has the same four. */
+const ROUNDS = {
+  19: "Wild card", 20: "Divisional round",
+  21: "Conference championships", 22: "Super Bowl",
+};
+function weekName(week) { return ROUNDS[week] || "Week " + week; }
 let entryBar = null;          /* a payout actually seen on an entry screen */
 /* What a single leg of a 2-pick entry has to clear to be worth including.
    Read from the entry bar rather than hardcoded, so it follows Underdog's
@@ -323,7 +332,7 @@ function buildBoard() {
   filter.week = String(upcoming != null ? upcoming : weeks[weeks.length - 1]);
 
   const chips = $("board-filters");
-  weeks.forEach((w) => chipFor(chips, "week", String(w), "Week " + w));
+  weeks.forEach((w) => chipFor(chips, "week", String(w), weekName(w)));
   buildGameChips();
 
   /* A lookup, not a claim. The multiplier belongs to the entry screen and
@@ -565,7 +574,7 @@ function drawBoard() {
     const heading = document.createElement("h3");
     heading.className = "week";
     const title = document.createElement("span");
-    title.textContent = week ? "Week " + week : "Week not known";
+    title.textContent = week ? weekName(week) : "Week not known";
     const meta = document.createElement("span");
     meta.className = "week-meta";
     meta.textContent = count + (count === 1 ? " leg" : " legs") + " · "
@@ -1019,7 +1028,8 @@ function drawByGame(games) {
     const row = body.insertRow();
     const cells = [];
     for (let i = 0; i < 8; i++) cells.push(row.insertCell());
-    cells[0].textContent = g.week ? "Week " + g.week : "—";
+    cells[0].textContent = g.week ? weekName(g.week) : "—";
+    if (ROUNDS[g.week]) cells[0].className = "text";  /* long names wrap */
     cells[1].textContent = g.game;
     cells[1].className = "text";
     cells[2].textContent = g.recorded;
@@ -1240,7 +1250,7 @@ function drawSettled(rows) {
     const heading = document.createElement("h3");
     heading.className = "week";
     const title = document.createElement("span");
-    title.textContent = "Week " + parts[0] + " · " + parts[1];
+    title.textContent = weekName(parts[0]) + " · " + parts[1];
     const meta = document.createElement("span");
     meta.className = "week-meta";
     meta.textContent = right + " landed, " + wrong + " missed"
